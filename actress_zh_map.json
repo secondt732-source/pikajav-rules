@@ -1,5 +1,1882 @@
 {
   "version": 1,
   "updatedAt": "2026-12-14",
-  "entries": []
+  "entries": [
+    {
+      "zh": "三上悠亚",
+      "native": "三上悠亜",
+      "romaji": "Yua Mikami",
+      "aliases": [
+        "Mikami Yua",
+        "三上悠亜"
+      ]
+    },
+    {
+      "zh": "桥本有菜",
+      "native": "橋本ありな",
+      "romaji": "Arina Hashimoto",
+      "aliases": [
+        "Hashimoto Arina",
+        "橋本ありな"
+      ]
+    },
+    {
+      "zh": "明日花绮罗",
+      "native": "明日花キララ",
+      "romaji": "Kirara Asuka",
+      "aliases": [
+        "Asuka Kirara",
+        "明日花キララ"
+      ]
+    },
+    {
+      "zh": "波多野结衣",
+      "native": "波多野結衣",
+      "romaji": "Yui Hatano",
+      "aliases": [
+        "Hatano Yui",
+        "波多野結衣"
+      ]
+    },
+    {
+      "zh": "小宵虎南",
+      "native": "小宵こなん",
+      "romaji": "Konan Koyoi",
+      "aliases": [
+        "Koyoi Konan",
+        "小宵こなん"
+      ]
+    },
+    {
+      "zh": "桃乃木香奈",
+      "native": "桃乃木かな",
+      "romaji": "Kana Momonogi",
+      "aliases": [
+        "Momonogi Kana",
+        "桃乃木かな"
+      ]
+    },
+    {
+      "zh": "石川澪",
+      "native": "石川澪",
+      "romaji": "Mio Ishikawa",
+      "aliases": [
+        "Ishikawa Mio",
+        "石川澪"
+      ]
+    },
+    {
+      "zh": "山岸逢花",
+      "native": "山岸逢花",
+      "romaji": "Aika Yamagishi",
+      "aliases": [
+        "Yamagishi Aika",
+        "山岸逢花"
+      ]
+    },
+    {
+      "zh": "枫可怜",
+      "native": "楓カレン",
+      "romaji": "Karen Kaede",
+      "aliases": [
+        "Kaede Karen",
+        "楓カレン"
+      ]
+    },
+    {
+      "zh": "相泽南",
+      "native": "相沢みなみ",
+      "romaji": "Minami Aizawa",
+      "aliases": [
+        "Aizawa Minami",
+        "相沢みなみ"
+      ]
+    },
+    {
+      "zh": "本庄铃",
+      "native": "本庄鈴",
+      "romaji": "Suzu Honjo",
+      "aliases": [
+        "Honjo Suzu",
+        "本庄鈴"
+      ]
+    },
+    {
+      "zh": "七泽米亚",
+      "native": "七沢みあ",
+      "romaji": "Mia Nanasawa",
+      "aliases": [
+        "Nanasawa Mia",
+        "七沢みあ"
+      ]
+    },
+    {
+      "zh": "深田咏美",
+      "native": "深田えいみ",
+      "romaji": "Eimi Fukada",
+      "aliases": [
+        "Fukada Eimi",
+        "深田えいみ"
+      ]
+    },
+    {
+      "zh": "河北彩花",
+      "native": "河北彩花",
+      "romaji": "Saika Kawakita",
+      "aliases": [
+        "Kawakita Saika",
+        "河北彩伽",
+        "かわきた さいか",
+        "萌名"
+      ]
+    },
+    {
+      "zh": "新有菜",
+      "native": "新ありな",
+      "romaji": "Arina Arata",
+      "aliases": [
+        "Arata Arina",
+        "新ありな"
+      ]
+    },
+    {
+      "zh": "爱弓凉",
+      "native": "愛弓りょう",
+      "romaji": "Ryo Ayumi",
+      "aliases": [
+        "Ayumi Ryo",
+        "愛弓りょう"
+      ]
+    },
+    {
+      "zh": "木下凛凛子",
+      "native": "木下凛々子",
+      "romaji": "Ririko Kinoshita",
+      "aliases": [
+        "Kinoshita Ririko",
+        "木下凛々子"
+      ]
+    },
+    {
+      "zh": "白峰美羽",
+      "native": "白峰ミウ",
+      "romaji": "Miu Shiromine",
+      "aliases": [
+        "Shiromine Miu",
+        "白峰ミウ"
+      ]
+    },
+    {
+      "zh": "星宫一花",
+      "native": "星宮一花",
+      "romaji": "Ichika Hoshimiya",
+      "aliases": [
+        "Hoshimiya Ichika",
+        "星宮一花"
+      ]
+    },
+    {
+      "zh": "东云美玲",
+      "native": "東雲みれい",
+      "romaji": "Mirei Shinonome",
+      "aliases": [
+        "Shinonome Mirei",
+        "東雲みれい"
+      ]
+    },
+    {
+      "zh": "青空光",
+      "native": "青空ひかり",
+      "romaji": "Hikari Aozora",
+      "aliases": [
+        "Aozora Hikari",
+        "青空ひかり"
+      ]
+    },
+    {
+      "zh": "小仓七海",
+      "native": "小倉七海",
+      "romaji": "Nanami Ogura",
+      "aliases": [
+        "Ogura Nanami",
+        "小倉七海"
+      ]
+    },
+    {
+      "zh": "沙月惠奈",
+      "native": "沙月恵奈",
+      "romaji": "Ena Satsuki",
+      "aliases": [
+        "Satsuki Ena",
+        "沙月恵奈"
+      ]
+    },
+    {
+      "zh": "明日见未来",
+      "native": "明日見未来",
+      "romaji": "Mirai Asumi",
+      "aliases": [
+        "Asumi Mirai",
+        "明日見未来"
+      ]
+    },
+    {
+      "zh": "八木奈奈",
+      "native": "八木奈々",
+      "romaji": "Nana Yagi",
+      "aliases": [
+        "Yagi Nana",
+        "八木奈々"
+      ]
+    },
+    {
+      "zh": "末广纯",
+      "native": "末広純",
+      "romaji": "Jun Suehiro",
+      "aliases": [
+        "Suehiro Jun",
+        "末広純"
+      ]
+    },
+    {
+      "zh": "恋渊桃菜",
+      "native": "恋渕ももな",
+      "romaji": "Momona Koibuchi",
+      "aliases": [
+        "Koibuchi Momona",
+        "恋渕ももな"
+      ]
+    },
+    {
+      "zh": "美谷朱里",
+      "native": "美谷朱里",
+      "romaji": "Akari Mitani",
+      "aliases": [
+        "Mitani Akari",
+        "美谷朱里"
+      ]
+    },
+    {
+      "zh": "蜜美杏",
+      "native": "蜜美杏",
+      "romaji": "An Mitsumi",
+      "aliases": [
+        "Mitsumi An",
+        "蜜美杏"
+      ]
+    },
+    {
+      "zh": "白桃花",
+      "native": "白桃はな",
+      "romaji": "Hana Shirato",
+      "aliases": [
+        "Shirato Hana",
+        "白桃はな"
+      ]
+    },
+    {
+      "zh": "小花暖",
+      "native": "小花のん",
+      "romaji": "Non Kohana",
+      "aliases": [
+        "Kohana Non",
+        "小花のん"
+      ]
+    },
+    {
+      "zh": "小野夕子",
+      "native": "小野夕子",
+      "romaji": "Yuko Ono",
+      "aliases": [
+        "Ono Yuko",
+        "小野夕子"
+      ]
+    },
+    {
+      "zh": "森泽佳奈",
+      "native": "森沢かな",
+      "romaji": "Kana Morisawa",
+      "aliases": [
+        "Morisawa Kana",
+        "森沢かな"
+      ]
+    },
+    {
+      "zh": "望月里沙",
+      "native": "望月りさ",
+      "romaji": "Risa Mochizuki",
+      "aliases": [
+        "Mochizuki Risa",
+        "望月りさ"
+      ]
+    },
+    {
+      "zh": "田中宁宁",
+      "native": "田中ねね",
+      "romaji": "Nene Tanaka",
+      "aliases": [
+        "Tanaka Nene",
+        "田中ねね"
+      ]
+    },
+    {
+      "zh": "七岛舞",
+      "native": "七嶋舞",
+      "romaji": "Mai Nanashima",
+      "aliases": [
+        "Nanashima Mai",
+        "七嶋舞"
+      ]
+    },
+    {
+      "zh": "河合明日菜",
+      "native": "河合あすな",
+      "romaji": "Asuna Kawai",
+      "aliases": [
+        "Kawai Asuna",
+        "河合あすな"
+      ]
+    },
+    {
+      "zh": "水野朝阳",
+      "native": "水野朝陽",
+      "romaji": "Asahi Mizuno",
+      "aliases": [
+        "Mizuno Asahi",
+        "水野朝陽"
+      ]
+    },
+    {
+      "zh": "逢泽美优",
+      "native": "逢沢みゆ",
+      "romaji": "Miyu Aizawa",
+      "aliases": [
+        "Aizawa Miyu",
+        "逢沢みゆ"
+      ]
+    },
+    {
+      "zh": "宫下玲奈",
+      "native": "宮下玲奈",
+      "romaji": "Rena Miyashita",
+      "aliases": [
+        "Miyashita Rena",
+        "宮下玲奈"
+      ]
+    },
+    {
+      "zh": "伊藤舞雪",
+      "native": "伊藤舞雪",
+      "romaji": "Mayuki Ito",
+      "aliases": [
+        "Ito Mayuki",
+        "伊藤舞雪"
+      ]
+    },
+    {
+      "zh": "樱空桃",
+      "native": "桜空もも",
+      "romaji": "Momo Sakura",
+      "aliases": [
+        "Sakura Momo",
+        "桜空もも"
+      ]
+    },
+    {
+      "zh": "梦乃爱华",
+      "native": "夢乃あいか",
+      "romaji": "Aika Yumeno",
+      "aliases": [
+        "Yumeno Aika",
+        "夢乃あいか"
+      ]
+    },
+    {
+      "zh": "葵司",
+      "native": "葵つかさ",
+      "romaji": "Tsukasa Aoi",
+      "aliases": [
+        "Aoi Tsukasa",
+        "葵つかさ"
+      ]
+    },
+    {
+      "zh": "天使萌",
+      "native": "天使もえ",
+      "romaji": "Moe Amatsuka",
+      "aliases": [
+        "Amatsuka Moe",
+        "天使もえ"
+      ]
+    },
+    {
+      "zh": "松本一香",
+      "native": "松本いちか",
+      "romaji": "Ichika Matsumoto",
+      "aliases": [
+        "Matsumoto Ichika",
+        "松本いちか"
+      ]
+    },
+    {
+      "zh": "小岛南",
+      "native": "小島みなみ",
+      "romaji": "Minami Kojima",
+      "aliases": [
+        "Kojima Minami",
+        "小島みなみ"
+      ]
+    },
+    {
+      "zh": "凉森玲梦",
+      "native": "涼森れむ",
+      "romaji": "Remu Suzumori",
+      "aliases": [
+        "Suzumori Remu",
+        "涼森れむ"
+      ]
+    },
+    {
+      "zh": "神木丽",
+      "native": "神木麗",
+      "romaji": "Rei Kamiki",
+      "aliases": [
+        "Kamiki Rei",
+        "神木麗"
+      ]
+    },
+    {
+      "zh": "楪可怜",
+      "native": "楪カレン",
+      "romaji": "Karen Yuzuriha",
+      "aliases": [
+        "Yuzuriha Karen",
+        "楪カレン"
+      ]
+    },
+    {
+      "zh": "日向真凛",
+      "native": "日向真凛",
+      "romaji": "Marin Hinata",
+      "aliases": [
+        "Hinata Marin",
+        "日向真凛"
+      ]
+    },
+    {
+      "zh": "三田真铃",
+      "native": "三田真鈴",
+      "romaji": "Marin Mita",
+      "aliases": [
+        "Mita Marin",
+        "三田真鈴"
+      ]
+    },
+    {
+      "zh": "凪光",
+      "native": "凪ひかる",
+      "romaji": "Hikaru Nagi",
+      "aliases": [
+        "Nagi Hikaru",
+        "凪ひかる"
+      ]
+    },
+    {
+      "zh": "塔乃花铃",
+      "native": "塔乃花鈴",
+      "romaji": "Karin Tono",
+      "aliases": [
+        "Tono Karin",
+        "塔乃花鈴"
+      ]
+    },
+    {
+      "zh": "白上咲花",
+      "native": "白上咲花",
+      "romaji": "Saki Shirakami",
+      "aliases": [
+        "Shirakami Saki",
+        "白上咲花"
+      ]
+    },
+    {
+      "zh": "五日市芽依",
+      "native": "五日市芽依",
+      "romaji": "Mei Itsukaichi",
+      "aliases": [
+        "Itsukaichi Mei",
+        "五日市芽依"
+      ]
+    },
+    {
+      "zh": "渚恋生",
+      "native": "渚恋生",
+      "romaji": "Koi Nagisa",
+      "aliases": [
+        "Nagisa Koi",
+        "渚恋生"
+      ]
+    },
+    {
+      "zh": "彩月七绪",
+      "native": "彩月七緒",
+      "romaji": "Nao Satsuki",
+      "aliases": [
+        "Satsuki Nao",
+        "彩月七緒"
+      ]
+    },
+    {
+      "zh": "未步奈奈",
+      "native": "未歩なな",
+      "romaji": "Nana Miho",
+      "aliases": [
+        "Miho Nana",
+        "未歩なな"
+      ]
+    },
+    {
+      "zh": "森日向子",
+      "native": "森日向子",
+      "romaji": "Hinako Mori",
+      "aliases": [
+        "Mori Hinako",
+        "森日向子"
+      ]
+    },
+    {
+      "zh": "神宫寺奈绪",
+      "native": "神宮寺ナオ",
+      "romaji": "Nao Jinguji",
+      "aliases": [
+        "Jinguji Nao",
+        "神宮寺ナオ"
+      ]
+    },
+    {
+      "zh": "西宫梦",
+      "native": "西宮ゆめ",
+      "romaji": "Yume Nishimiya",
+      "aliases": [
+        "Nishimiya Yume",
+        "西宮ゆめ"
+      ]
+    },
+    {
+      "zh": "小野六花",
+      "native": "小野六花",
+      "romaji": "Rikka Ono",
+      "aliases": [
+        "Ono Rikka",
+        "小野六花"
+      ]
+    },
+    {
+      "zh": "miru",
+      "native": "miru",
+      "romaji": "miru",
+      "aliases": [
+        "miru"
+      ]
+    },
+    {
+      "zh": "加美杏奈",
+      "native": "加美杏奈",
+      "romaji": "Anna Kami",
+      "aliases": [
+        "Kami Anna",
+        "加美杏奈"
+      ]
+    },
+    {
+      "zh": "鹫尾芽衣",
+      "native": "鷲尾めい",
+      "romaji": "Mei Washio",
+      "aliases": [
+        "Washio Mei",
+        "鷲尾めい"
+      ]
+    },
+    {
+      "zh": "白坂有以",
+      "native": "白坂有以",
+      "romaji": "Ari Shirasaka",
+      "aliases": [
+        "Shirasaka Ari",
+        "白坂有以"
+      ]
+    },
+    {
+      "zh": "桃园怜奈",
+      "native": "桃園怜奈",
+      "romaji": "Rena Momozono",
+      "aliases": [
+        "Momozono Rena",
+        "桃園怜奈"
+      ]
+    },
+    {
+      "zh": "吉高宁宁",
+      "native": "吉高寧々",
+      "romaji": "Nene Yoshitaka",
+      "aliases": [
+        "Yoshitaka Nene",
+        "吉高寧々"
+      ]
+    },
+    {
+      "zh": "推川悠里",
+      "native": "推川ゆうり",
+      "romaji": "Yuri Oshikawa",
+      "aliases": [
+        "Oshikawa Yuri",
+        "推川ゆうり"
+      ]
+    },
+    {
+      "zh": "日向夏",
+      "native": "日向なつ",
+      "romaji": "Natsu Hinata",
+      "aliases": [
+        "Hinata Natsu",
+        "日向なつ"
+      ]
+    },
+    {
+      "zh": "琴音华",
+      "native": "琴音華",
+      "romaji": "Hana Kotone",
+      "aliases": [
+        "Kotone Hana",
+        "琴音華"
+      ]
+    },
+    {
+      "zh": "三舩美铃",
+      "native": "三舩みすず",
+      "romaji": "Misuzu Mifune",
+      "aliases": [
+        "Mifune Misuzu",
+        "三舩みすず"
+      ]
+    },
+    {
+      "zh": "三田樱",
+      "native": "三田サクラ",
+      "romaji": "Sakura Mita",
+      "aliases": [
+        "Mita Sakura",
+        "三田サクラ"
+      ]
+    },
+    {
+      "zh": "吉泽明步",
+      "native": "吉沢明歩",
+      "romaji": "Akiho Yoshizawa",
+      "aliases": [
+        "Yoshizawa Akiho",
+        "吉沢明歩"
+      ]
+    },
+    {
+      "zh": "苍井空",
+      "native": "蒼井そら",
+      "romaji": "Sora Aoi",
+      "aliases": [
+        "Aoi Sora",
+        "蒼井そら"
+      ]
+    },
+    {
+      "zh": "小泽玛利亚",
+      "native": "小澤マリア",
+      "romaji": "Maria Ozawa",
+      "aliases": [
+        "Ozawa Maria",
+        "小澤マリア"
+      ]
+    },
+    {
+      "zh": "松岛枫",
+      "native": "松島かえで",
+      "romaji": "Kaede Matsushima",
+      "aliases": [
+        "Matsushima Kaede",
+        "松島かえで"
+      ]
+    },
+    {
+      "zh": "上原亚衣",
+      "native": "上原亜衣",
+      "romaji": "Ai Uehara",
+      "aliases": [
+        "Uehara Ai",
+        "上原亜衣"
+      ]
+    },
+    {
+      "zh": "希崎洁西卡",
+      "native": "希崎ジェシカ",
+      "romaji": "Jessica Kizaki",
+      "aliases": [
+        "Kizaki Jessica",
+        "希崎ジェシカ"
+      ]
+    },
+    {
+      "zh": "大桥未久",
+      "native": "大橋未久",
+      "romaji": "Miku Ohashi",
+      "aliases": [
+        "Ohashi Miku",
+        "大橋未久"
+      ]
+    },
+    {
+      "zh": "Rio",
+      "native": "Rio",
+      "romaji": "Rio",
+      "aliases": [
+        "Rio"
+      ]
+    },
+    {
+      "zh": "柚木提娜",
+      "native": "柚木ティナ",
+      "romaji": "Tina Yuzuki",
+      "aliases": [
+        "Yuzuki Tina",
+        "柚木ティナ"
+      ]
+    },
+    {
+      "zh": "麻生希",
+      "native": "麻生希",
+      "romaji": "Nozomi Aso",
+      "aliases": [
+        "Aso Nozomi",
+        "麻生希"
+      ]
+    },
+    {
+      "zh": "一之濑亚美莉",
+      "native": "一ノ瀬アメリ",
+      "romaji": "Ameri Ichinose",
+      "aliases": [
+        "Ichinose Ameri",
+        "一之瀨亞美莉",
+        "瀬亜美莉",
+        "濑亚美莉",
+        "美空あやか",
+        "美空彩香",
+        "Ayaka Misora",
+        "栗栖エリカ"
+      ]
+    },
+    {
+      "zh": "篠田优",
+      "native": "篠田ゆう",
+      "romaji": "Yu Shinoda",
+      "aliases": [
+        "Shinoda Yu",
+        "篠田ゆう"
+      ]
+    },
+    {
+      "zh": "友田彩也香",
+      "native": "友田彩也香",
+      "romaji": "Ayaka Tomoda",
+      "aliases": [
+        "Tomoda Ayaka",
+        "友田彩也香"
+      ]
+    },
+    {
+      "zh": "椎名空",
+      "native": "椎名そら",
+      "romaji": "Sora Shiina",
+      "aliases": [
+        "Shiina Sora",
+        "椎名そら"
+      ]
+    },
+    {
+      "zh": "奥田咲",
+      "native": "奥田咲",
+      "romaji": "Saki Okuda",
+      "aliases": [
+        "Okuda Saki",
+        "奥田咲"
+      ]
+    },
+    {
+      "zh": "枢木葵",
+      "native": "枢木あおい",
+      "romaji": "Aoi Kururugi",
+      "aliases": [
+        "Kururugi Aoi",
+        "枢木あおい"
+      ]
+    },
+    {
+      "zh": "市川雅美",
+      "native": "市川まさみ",
+      "romaji": "Masami Ichikawa",
+      "aliases": [
+        "Ichikawa Masami",
+        "市川まさみ"
+      ]
+    },
+    {
+      "zh": "北川瞳",
+      "native": "北川瞳",
+      "romaji": "Hitomi Kitagawa",
+      "aliases": [
+        "Kitagawa Hitomi",
+        "北川瞳"
+      ]
+    },
+    {
+      "zh": "水卜樱",
+      "native": "水卜さくら",
+      "romaji": "Sakura Miura",
+      "aliases": [
+        "Miura Sakura",
+        "水卜さくら"
+      ]
+    },
+    {
+      "zh": "水卜麻衣奈",
+      "native": "水卜麻衣奈",
+      "romaji": "Maina Miura",
+      "aliases": [
+        "Miura Maina",
+        "水卜麻衣奈"
+      ]
+    },
+    {
+      "zh": "佐佐木明希",
+      "native": "佐々木あき",
+      "romaji": "Aki Sasaki",
+      "aliases": [
+        "Sasaki Aki",
+        "佐々木あき"
+      ]
+    },
+    {
+      "zh": "武藤彩香",
+      "native": "武藤あやか",
+      "romaji": "Ayaka Muto",
+      "aliases": [
+        "Muto Ayaka",
+        "武藤あやか"
+      ]
+    },
+    {
+      "zh": "佳苗琉花",
+      "native": "佳苗るか",
+      "romaji": "Ruka Kanae",
+      "aliases": [
+        "Kanae Ruka",
+        "佳苗るか"
+      ]
+    },
+    {
+      "zh": "安斋拉拉",
+      "native": "安齋らら",
+      "romaji": "Rara Anzai",
+      "aliases": [
+        "Anzai Rara",
+        "安齋らら"
+      ]
+    },
+    {
+      "zh": "香水纯",
+      "native": "香水じゅん",
+      "romaji": "Jun Kasui",
+      "aliases": [
+        "Kasui Jun",
+        "香水じゅん"
+      ]
+    },
+    {
+      "zh": "JULIA",
+      "native": "JULIA",
+      "romaji": "JULIA",
+      "aliases": [
+        "JULIA"
+      ]
+    },
+    {
+      "zh": "佐山爱",
+      "native": "佐山愛",
+      "romaji": "Ai Sayama",
+      "aliases": [
+        "Sayama Ai",
+        "佐山愛"
+      ]
+    },
+    {
+      "zh": "希美真帆",
+      "native": "希美まほ",
+      "romaji": "Maho Nozomi",
+      "aliases": [
+        "Nozomi Maho",
+        "希美まほ"
+      ]
+    },
+    {
+      "zh": "羽田爱",
+      "native": "羽田愛",
+      "romaji": "Ai Haneda",
+      "aliases": [
+        "Haneda Ai",
+        "羽田愛"
+      ]
+    },
+    {
+      "zh": "风间由美",
+      "native": "風間ゆみ",
+      "romaji": "Yumi Kazama",
+      "aliases": [
+        "Kazama Yumi",
+        "風間ゆみ"
+      ]
+    },
+    {
+      "zh": "翔田千里",
+      "native": "翔田千里",
+      "romaji": "Chisato Shoda",
+      "aliases": [
+        "Shoda Chisato",
+        "翔田千里"
+      ]
+    },
+    {
+      "zh": "北条麻妃",
+      "native": "北条麻妃",
+      "romaji": "Maki Hojo",
+      "aliases": [
+        "Hojo Maki",
+        "北条麻妃"
+      ]
+    },
+    {
+      "zh": "川上优",
+      "native": "川上ゆう",
+      "romaji": "Yu Kawakami",
+      "aliases": [
+        "Kawakami Yu",
+        "川上ゆう"
+      ]
+    },
+    {
+      "zh": "白木优子",
+      "native": "白木優子",
+      "romaji": "Yuko Shiraki",
+      "aliases": [
+        "Shiraki Yuko",
+        "白木優子"
+      ]
+    },
+    {
+      "zh": "加藤桃香",
+      "native": "加藤ももか",
+      "romaji": "Momoka Kato",
+      "aliases": [
+        "Kato Momoka",
+        "加藤ももか"
+      ]
+    },
+    {
+      "zh": "大槻响",
+      "native": "大槻ひびき",
+      "romaji": "Hibiki Otsuki",
+      "aliases": [
+        "Otsuki Hibiki",
+        "大槻ひびき"
+      ]
+    },
+    {
+      "zh": "佐仓绊",
+      "native": "佐倉絆",
+      "romaji": "Kizuna Sakura",
+      "aliases": [
+        "Sakura Kizuna",
+        "佐倉絆"
+      ]
+    },
+    {
+      "zh": "AIKA",
+      "native": "AIKA",
+      "romaji": "AIKA",
+      "aliases": [
+        "AIKA"
+      ]
+    },
+    {
+      "zh": "莲实克蕾儿",
+      "native": "蓮実クレア",
+      "romaji": "Claire Hasumi",
+      "aliases": [
+        "Hasumi Claire",
+        "蓮実クレア"
+      ]
+    },
+    {
+      "zh": "古川伊织",
+      "native": "古川いおり",
+      "romaji": "Iori Furukawa",
+      "aliases": [
+        "Furukawa Iori",
+        "古川いおり"
+      ]
+    },
+    {
+      "zh": "铃村爱里",
+      "native": "鈴村あいり",
+      "romaji": "Airi Suzumura",
+      "aliases": [
+        "Suzumura Airi",
+        "鈴村あいり"
+      ]
+    },
+    {
+      "zh": "希志爱野",
+      "native": "希志あいの",
+      "romaji": "Aino Kishi",
+      "aliases": [
+        "Kishi Aino",
+        "希志あいの"
+      ]
+    },
+    {
+      "zh": "成濑心美",
+      "native": "成瀬心美",
+      "romaji": "Kokomi Naruse",
+      "aliases": [
+        "Naruse Kokomi",
+        "成瀬心美"
+      ]
+    },
+    {
+      "zh": "瑠川莉娜",
+      "native": "瑠川リナ",
+      "romaji": "Rina Rukawa",
+      "aliases": [
+        "Rukawa Rina",
+        "瑠川リナ"
+      ]
+    },
+    {
+      "zh": "早乙女露依",
+      "native": "早乙女ルイ",
+      "romaji": "Rui Saotome",
+      "aliases": [
+        "Saotome Rui",
+        "早乙女ルイ"
+      ]
+    },
+    {
+      "zh": "爱田由",
+      "native": "愛田由",
+      "romaji": "Yu Aida",
+      "aliases": [
+        "Aida Yu",
+        "愛田由"
+      ]
+    },
+    {
+      "zh": "原千寻",
+      "native": "原千尋",
+      "romaji": "Chihiro Hara",
+      "aliases": [
+        "Hara Chihiro",
+        "原千尋"
+      ]
+    },
+    {
+      "zh": "初音实",
+      "native": "初音みのり",
+      "romaji": "Minori Hatsune",
+      "aliases": [
+        "Hatsune Minori",
+        "初音みのり"
+      ]
+    },
+    {
+      "zh": "松下纱荣子",
+      "native": "松下紗栄子",
+      "romaji": "Saeko Matsushita",
+      "aliases": [
+        "Matsushita Saeko",
+        "松下紗栄子"
+      ]
+    },
+    {
+      "zh": "天海翼",
+      "native": "天海つばさ",
+      "romaji": "Tsubasa Amami",
+      "aliases": [
+        "Amami Tsubasa",
+        "天海つばさ"
+      ]
+    },
+    {
+      "zh": "樱井步",
+      "native": "桜井あゆ",
+      "romaji": "Ayu Sakurai",
+      "aliases": [
+        "Sakurai Ayu",
+        "桜井あゆ"
+      ]
+    },
+    {
+      "zh": "美竹铃",
+      "native": "美竹すず",
+      "romaji": "Suzu Mitake",
+      "aliases": [
+        "Mitake Suzu",
+        "美竹すず"
+      ]
+    },
+    {
+      "zh": "星奈爱",
+      "native": "星奈あい",
+      "romaji": "Ai Hoshina",
+      "aliases": [
+        "Hoshina Ai",
+        "星奈あい"
+      ]
+    },
+    {
+      "zh": "藤浦惠",
+      "native": "藤浦めぐ",
+      "romaji": "Megu Fujiura",
+      "aliases": [
+        "Fujiura Megu",
+        "藤浦めぐ"
+      ]
+    },
+    {
+      "zh": "大泽佑香",
+      "native": "大沢佑香",
+      "romaji": "Yuka Osawa",
+      "aliases": [
+        "Osawa Yuka",
+        "大沢佑香"
+      ]
+    },
+    {
+      "zh": "小西悠",
+      "native": "小西悠",
+      "romaji": "Yu Konishi",
+      "aliases": [
+        "Konishi Yu",
+        "小西悠"
+      ]
+    },
+    {
+      "zh": "栗山莉绪",
+      "native": "栗山莉緒",
+      "romaji": "Rio Kuriyama",
+      "aliases": [
+        "Kuriyama Rio",
+        "栗山莉緒"
+      ]
+    },
+    {
+      "zh": "神咲诗织",
+      "native": "神咲詩織",
+      "romaji": "Shiori Kamisaki",
+      "aliases": [
+        "Kamisaki Shiori",
+        "神咲詩織"
+      ]
+    },
+    {
+      "zh": "水野唯",
+      "native": "水野唯",
+      "romaji": "Yui Mizuno",
+      "aliases": [
+        "Mizuno Yui",
+        "水野唯"
+      ]
+    },
+    {
+      "zh": "南梨央奈",
+      "native": "南梨央奈",
+      "romaji": "Riona Minami",
+      "aliases": [
+        "Minami Riona",
+        "南梨央奈"
+      ]
+    },
+    {
+      "zh": "桃谷绘里香",
+      "native": "桃谷エリカ",
+      "romaji": "Erika Momotani",
+      "aliases": [
+        "Momotani Erika",
+        "桃谷エリカ"
+      ]
+    },
+    {
+      "zh": "白石茉莉奈",
+      "native": "白石茉莉奈",
+      "romaji": "Marina Shiraishi",
+      "aliases": [
+        "Shiraishi Marina",
+        "白石茉莉奈"
+      ]
+    },
+    {
+      "zh": "初川南",
+      "native": "初川みなみ",
+      "romaji": "Minami Hatsukawa",
+      "aliases": [
+        "Hatsukawa Minami",
+        "初川みなみ"
+      ]
+    },
+    {
+      "zh": "神纳花",
+      "native": "神納花",
+      "romaji": "Hana Kano",
+      "aliases": [
+        "Kano Hana",
+        "神納花"
+      ]
+    },
+    {
+      "zh": "夏目彩春",
+      "native": "夏目彩春",
+      "romaji": "Iroha Natsume",
+      "aliases": [
+        "Natsume Iroha",
+        "夏目彩春"
+      ]
+    },
+    {
+      "zh": "三浦步美",
+      "native": "三浦歩美",
+      "romaji": "Ayumi Miura",
+      "aliases": [
+        "Miura Ayumi",
+        "三浦歩美"
+      ]
+    },
+    {
+      "zh": "木下日葵",
+      "native": "木下ひまり",
+      "romaji": "Himari Kinoshita",
+      "aliases": [
+        "Kinoshita Himari",
+        "木下ひまり"
+      ]
+    },
+    {
+      "zh": "葵百合香",
+      "native": "葵百合香",
+      "romaji": "Yurika Aoi",
+      "aliases": [
+        "Aoi Yurika",
+        "葵百合香"
+      ]
+    },
+    {
+      "zh": "乃木萤",
+      "native": "乃木蛍",
+      "romaji": "Hotaru Nogi",
+      "aliases": [
+        "Nogi Hotaru",
+        "乃木蛍"
+      ]
+    },
+    {
+      "zh": "佐知子",
+      "native": "佐知子",
+      "romaji": "Sachiko",
+      "aliases": [
+        "Sachiko",
+        "佐知子"
+      ]
+    },
+    {
+      "zh": "君岛美绪",
+      "native": "君島みお",
+      "romaji": "Mio Kimijima",
+      "aliases": [
+        "Kimijima Mio",
+        "君島みお"
+      ]
+    },
+    {
+      "zh": "神谷千佳",
+      "native": "神谷千佳",
+      "romaji": "Chika Kamiya",
+      "aliases": [
+        "Kamiya Chika",
+        "神谷千佳"
+      ]
+    },
+    {
+      "zh": "有村千佳",
+      "native": "有村千佳",
+      "romaji": "Chika Arimura",
+      "aliases": [
+        "Arimura Chika",
+        "有村千佳"
+      ]
+    },
+    {
+      "zh": "水端麻美",
+      "native": "水端あさみ",
+      "romaji": "Asami Mizuhata",
+      "aliases": [
+        "Mizuhata Asami",
+        "水端あさみ"
+      ]
+    },
+    {
+      "zh": "星空萌爱",
+      "native": "星空もあ",
+      "romaji": "Moa Hoshizora",
+      "aliases": [
+        "Hoshizora Moa",
+        "星空もあ"
+      ]
+    },
+    {
+      "zh": "桃尻香奈芽",
+      "native": "桃尻かなめ",
+      "romaji": "Kaname Momojiri",
+      "aliases": [
+        "Momojiri Kaname",
+        "桃尻かなめ"
+      ]
+    },
+    {
+      "zh": "仓多真央",
+      "native": "倉多まお",
+      "romaji": "Mao Kurata",
+      "aliases": [
+        "Kurata Mao",
+        "倉多まお"
+      ]
+    },
+    {
+      "zh": "香坂纱梨",
+      "native": "香坂紗梨",
+      "romaji": "Sari Kosaka",
+      "aliases": [
+        "Kosaka Sari",
+        "香坂紗梨"
+      ]
+    },
+    {
+      "zh": "樱木美音",
+      "native": "桜木美音",
+      "romaji": "Mion Sakuragi",
+      "aliases": [
+        "Sakuragi Mion",
+        "桜木美音"
+      ]
+    },
+    {
+      "zh": "岬梓",
+      "native": "岬あずさ",
+      "romaji": "Azusa Misaki",
+      "aliases": [
+        "Misaki Azusa",
+        "岬あずさ"
+      ]
+    },
+    {
+      "zh": "羽咲美晴",
+      "native": "羽咲みはる",
+      "romaji": "Miharu Usa",
+      "aliases": [
+        "Usa Miharu",
+        "羽咲みはる"
+      ]
+    },
+    {
+      "zh": "八乃翼",
+      "native": "八乃つばさ",
+      "romaji": "Tsubasa Hachino",
+      "aliases": [
+        "Hachino Tsubasa",
+        "八乃つばさ"
+      ]
+    },
+    {
+      "zh": "吉根柚莉爱",
+      "native": "吉根ゆりあ",
+      "romaji": "Yuria Yoshine",
+      "aliases": [
+        "Yoshine Yuria",
+        "吉根ゆりあ"
+      ]
+    },
+    {
+      "zh": "安位薰",
+      "native": "安位薫",
+      "romaji": "Kaoru Yasui",
+      "aliases": [
+        "Yasui Kaoru",
+        "安位薫"
+      ]
+    },
+    {
+      "zh": "小铃美久留",
+      "native": "小鈴みくる",
+      "romaji": "Mikuru Kosuzu",
+      "aliases": [
+        "Kosuzu Mikuru",
+        "小鈴みくる"
+      ]
+    },
+    {
+      "zh": "月乃露娜",
+      "native": "月乃ルナ",
+      "romaji": "Luna Tsukino",
+      "aliases": [
+        "Tsukino Luna",
+        "月乃ルナ"
+      ]
+    },
+    {
+      "zh": "新井理玛",
+      "native": "新井リマ",
+      "romaji": "Rima Arai",
+      "aliases": [
+        "Arai Rima",
+        "新井リマ"
+      ]
+    },
+    {
+      "zh": "百永沙里奈",
+      "native": "百永さりな",
+      "romaji": "Sarina Momonaga",
+      "aliases": [
+        "Momonaga Sarina",
+        "百永さりな"
+      ]
+    },
+    {
+      "zh": "村上悠华",
+      "native": "村上悠華",
+      "romaji": "Yuka Murakami",
+      "aliases": [
+        "Murakami Yuka",
+        "村上悠華"
+      ]
+    },
+    {
+      "zh": "北野未奈",
+      "native": "北野未奈",
+      "romaji": "Mina Kitano",
+      "aliases": [
+        "Kitano Mina",
+        "北野未奈"
+      ]
+    },
+    {
+      "zh": "天马唯",
+      "native": "天馬ゆい",
+      "romaji": "Yui Tenma",
+      "aliases": [
+        "Tenma Yui",
+        "天馬ゆい"
+      ]
+    },
+    {
+      "zh": "星七虹",
+      "native": "星七虹",
+      "romaji": "Niji Hoshina",
+      "aliases": [
+        "Hoshina Niji",
+        "星七虹"
+      ]
+    },
+    {
+      "zh": "石原希望",
+      "native": "石原希望",
+      "romaji": "Nozomi Ishihara",
+      "aliases": [
+        "Ishihara Nozomi",
+        "石原希望"
+      ]
+    },
+    {
+      "zh": "美园和花",
+      "native": "美園和花",
+      "romaji": "Waka Misono",
+      "aliases": [
+        "Misono Waka",
+        "美園和花"
+      ]
+    },
+    {
+      "zh": "花宫丽",
+      "native": "花宮レイ",
+      "romaji": "Rei Hanamiya",
+      "aliases": [
+        "Hanamiya Rei",
+        "花宮レイ"
+      ]
+    },
+    {
+      "zh": "流川夕",
+      "native": "流川夕",
+      "romaji": "Yu Rukawa",
+      "aliases": [
+        "Rukawa Yu",
+        "流川夕"
+      ]
+    },
+    {
+      "zh": "绫瀬天",
+      "native": "綾瀬天",
+      "romaji": "Ten Ayase",
+      "aliases": [
+        "Ayase Ten",
+        "綾瀬天"
+      ]
+    },
+    {
+      "zh": "小凑四叶",
+      "native": "小湊よつ葉",
+      "romaji": "Yotsuha Kominato",
+      "aliases": [
+        "Kominato Yotsuha",
+        "小湊よつ葉"
+      ]
+    },
+    {
+      "zh": "青叶春",
+      "native": "青葉はる",
+      "romaji": "Haru Aoba",
+      "aliases": [
+        "Aoba Haru",
+        "青葉はる"
+      ]
+    },
+    {
+      "zh": "望月绫乃",
+      "native": "望月あやの",
+      "romaji": "Ayano Mochizuki",
+      "aliases": [
+        "Mochizuki Ayano",
+        "望月あやの"
+      ]
+    },
+    {
+      "zh": "铃木心春",
+      "native": "鈴木心春",
+      "romaji": "Koharu Suzuki",
+      "aliases": [
+        "Suzuki Koharu",
+        "鈴木心春"
+      ]
+    },
+    {
+      "zh": "日下部加奈",
+      "native": "日下部加奈",
+      "romaji": "Kana Kusakabe",
+      "aliases": [
+        "Kusakabe Kana",
+        "日下部加奈"
+      ]
+    },
+    {
+      "zh": "佐藤汐",
+      "native": "佐藤しお",
+      "romaji": "Shio Sato",
+      "aliases": [
+        "Sato Shio",
+        "佐藤しお"
+      ]
+    },
+    {
+      "zh": "真白里帆",
+      "native": "真白りほ",
+      "romaji": "Riho Mashiro",
+      "aliases": [
+        "Mashiro Riho",
+        "真白りほ"
+      ]
+    },
+    {
+      "zh": "二宫光",
+      "native": "二宮ひかり",
+      "romaji": "Hikari Ninomiya",
+      "aliases": [
+        "Ninomiya Hikari",
+        "二宮ひかり"
+      ]
+    },
+    {
+      "zh": "三叶千春",
+      "native": "三葉ちはる",
+      "romaji": "Chiharu Mitsuha",
+      "aliases": [
+        "Mitsuha Chiharu",
+        "三葉ちはる"
+      ]
+    },
+    {
+      "zh": "野野浦暖",
+      "native": "野々浦暖",
+      "romaji": "Non Nonoura",
+      "aliases": [
+        "Nonoura Non",
+        "野々浦暖"
+      ]
+    },
+    {
+      "zh": "宇野美玲",
+      "native": "宇野みれい",
+      "romaji": "Mirei Uno",
+      "aliases": [
+        "Uno Mirei",
+        "宇野みれい"
+      ]
+    },
+    {
+      "zh": "逢见莉香",
+      "native": "逢見リカ",
+      "romaji": "Rika Aimi",
+      "aliases": [
+        "Aimi Rika",
+        "逢見リカ"
+      ]
+    },
+    {
+      "zh": "东条夏",
+      "native": "東條なつ",
+      "romaji": "Natsu Tojo",
+      "aliases": [
+        "Tojo Natsu",
+        "東條なつ"
+      ]
+    },
+    {
+      "zh": "藤森里穗",
+      "native": "藤森里穂",
+      "romaji": "Riho Fujimori",
+      "aliases": [
+        "Fujimori Riho",
+        "藤森里穂"
+      ]
+    },
+    {
+      "zh": "美乃雀",
+      "native": "美乃すずめ",
+      "romaji": "Suzume Mino",
+      "aliases": [
+        "Mino Suzume",
+        "美乃すずめ"
+      ]
+    },
+    {
+      "zh": "八挂海",
+      "native": "八掛うみ",
+      "romaji": "Umi Yatsugake",
+      "aliases": [
+        "Yatsugake Umi",
+        "八掛うみ"
+      ]
+    },
+    {
+      "zh": "有冈美羽",
+      "native": "有岡みう",
+      "romaji": "Miu Arioka",
+      "aliases": [
+        "Arioka Miu",
+        "有岡みう"
+      ]
+    },
+    {
+      "zh": "小野坂唯",
+      "native": "小野坂ゆいか",
+      "romaji": "Yuika Onosaka",
+      "aliases": [
+        "Onosaka Yuika",
+        "小野坂ゆいか"
+      ]
+    },
+    {
+      "zh": "水川润",
+      "native": "水川潤",
+      "romaji": "Jun Mizukawa",
+      "aliases": [
+        "Mizukawa Jun",
+        "水川潤"
+      ]
+    },
+    {
+      "zh": "三崎奈奈",
+      "native": "三崎なな",
+      "romaji": "Nana Misaki",
+      "aliases": [
+        "Misaki Nana",
+        "三崎なな"
+      ]
+    },
+    {
+      "zh": "黑川堇",
+      "native": "黒川すみれ",
+      "romaji": "Sumire Kurokawa",
+      "aliases": [
+        "Kurokawa Sumire",
+        "黒川すみれ"
+      ]
+    },
+    {
+      "zh": "山手梨爱",
+      "native": "山手梨愛",
+      "romaji": "Ria Yamate",
+      "aliases": [
+        "Yamate Ria",
+        "山手梨愛"
+      ]
+    },
+    {
+      "zh": "吉良莉子",
+      "native": "吉良りこ",
+      "romaji": "Riko Kira",
+      "aliases": [
+        "Kira Riko",
+        "吉良りこ"
+      ]
+    },
+    {
+      "zh": "辻芽爱里",
+      "native": "辻芽愛里",
+      "romaji": "Meiri Tsuji",
+      "aliases": [
+        "Tsuji Meiri",
+        "辻芽愛里"
+      ]
+    },
+    {
+      "zh": "花狩舞",
+      "native": "花狩まい",
+      "romaji": "Mai Hanagari",
+      "aliases": [
+        "Hanagari Mai",
+        "花狩まい"
+      ]
+    },
+    {
+      "zh": "南条彩",
+      "native": "南條彩",
+      "romaji": "Aya Nanjo",
+      "aliases": [
+        "Nanjo Aya",
+        "南條彩"
+      ]
+    },
+    {
+      "zh": "宫岛芽衣",
+      "native": "宮島めい",
+      "romaji": "Mei Miyajima",
+      "aliases": [
+        "Miyajima Mei",
+        "宮島めい"
+      ]
+    },
+    {
+      "zh": "松冈美樱",
+      "native": "松岡美桜",
+      "romaji": "Mio Matsuoka",
+      "aliases": [
+        "Matsuoka Mio",
+        "松岡美桜"
+      ]
+    },
+    {
+      "zh": "栗衣里",
+      "native": "栗衣里",
+      "romaji": "Eri Kurii",
+      "aliases": [
+        "Kurii Eri",
+        "栗衣里"
+      ]
+    },
+    {
+      "zh": "小梅惠奈",
+      "native": "小梅えな",
+      "romaji": "Ena Koume",
+      "aliases": [
+        "Koume Ena",
+        "小梅えな"
+      ]
+    },
+    {
+      "zh": "清巳玲乃",
+      "native": "清巳れの",
+      "romaji": "Reno Kiyomi",
+      "aliases": [
+        "Kiyomi Reno",
+        "清巳れの"
+      ]
+    },
+    {
+      "zh": "广濑里绪菜",
+      "native": "広瀬りおな",
+      "romaji": "Riona Hirose",
+      "aliases": [
+        "Hirose Riona",
+        "広瀬りおな"
+      ]
+    },
+    {
+      "zh": "乃坂日和",
+      "native": "乃坂ひより",
+      "romaji": "Hiyori Nosaka",
+      "aliases": [
+        "Nosaka Hiyori",
+        "乃坂ひより"
+      ]
+    },
+    {
+      "zh": "天川空",
+      "native": "天川そら",
+      "romaji": "Sora Amakawa",
+      "aliases": [
+        "Amakawa Sora",
+        "天川そら"
+      ]
+    },
+    {
+      "zh": "月云夜",
+      "native": "月雲よる",
+      "romaji": "Yoru Tsukumo",
+      "aliases": [
+        "Tsukumo Yoru",
+        "月雲よる"
+      ]
+    },
+    {
+      "zh": "星野莉子",
+      "native": "星乃莉子",
+      "romaji": "Riko Hoshino",
+      "aliases": [
+        "Hoshino Riko",
+        "星乃莉子"
+      ]
+    },
+    {
+      "zh": "小仓由菜",
+      "native": "小倉由菜",
+      "romaji": "Yuna Ogura",
+      "aliases": [
+        "Ogura Yuna",
+        "小倉由菜"
+      ]
+    }
+  ]
 }
