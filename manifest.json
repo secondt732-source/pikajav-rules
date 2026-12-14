@@ -1,12 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-14",
   "keywords": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/keywords_zh_map.json",
-    "sha256": "ba11824bf30e606a4f2b78239ad10632443521a749ec10e62301a6cf885ed9e6"
+    "sha256": "1baec2184471a0b2846d8ef4f34e112be6d89c7cee4df4502089208fe4e40107"
   },
   "actresses": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/actress_zh_map.json",
-    "sha256": "549f3c3db9365317ce8fe3573d3d35cd67016f99a205207eae9cb6fa88585069"
+    "sha256": "5c82f40c3ab4e445429f593be97608be5fd32b8980ec32d43ca47d06009b128b"
   }
 }
