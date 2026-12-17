@@ -1,0 +1,6330 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17",
+  "period": "2026-12",
+  "boards": [
+    {
+      "id": "hot",
+      "label": "热销榜",
+      "source": "https://video.dmm.co.jp/av/ranking/?rankingType=actress",
+      "updatedAt": "2026-12-01",
+      "items": [
+        {
+          "rank": 1,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "尾崎绘里香",
+          "native": "尾崎えりか",
+          "romaji": "Erika Ozaki",
+          "canonicalKey": "尾崎えりか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/ozaki_erika.jpg",
+          "workCount": 603,
+          "badges": []
+        },
+        {
+          "rank": 2,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "皆月光",
+          "native": "皆月ひかる",
+          "romaji": "Hikaru Minazuki",
+          "canonicalKey": "皆月ひかる",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/minazuki_hikaru.jpg",
+          "workCount": 1167,
+          "badges": []
+        },
+        {
+          "rank": 3,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "沙月惠奈",
+          "native": "沙月恵奈",
+          "romaji": "Ena Satsuki",
+          "canonicalKey": "沙月恵奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/satuki_ena.jpg",
+          "workCount": 1193,
+          "badges": []
+        },
+        {
+          "rank": 4,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "森日向子",
+          "native": "森日向子",
+          "romaji": "Hinako Mori",
+          "canonicalKey": "森日向子",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mori_hinako.jpg",
+          "workCount": 974,
+          "badges": []
+        },
+        {
+          "rank": 5,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "美园和花",
+          "native": "美園和花",
+          "romaji": "Waka Misono",
+          "canonicalKey": "美園和花",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/misono_waka.jpg",
+          "workCount": 1451,
+          "badges": []
+        },
+        {
+          "rank": 6,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "羽月乃苍",
+          "native": "羽月乃蒼",
+          "romaji": "Noa Hazuki",
+          "canonicalKey": "羽月乃蒼",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/haruna_noa.jpg",
+          "workCount": 521,
+          "badges": []
+        },
+        {
+          "rank": 7,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "弥生美月",
+          "native": "弥生みづき",
+          "romaji": "Mizuki Yayoi",
+          "canonicalKey": "弥生みづき",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yayoi_miduki.jpg",
+          "workCount": 1460,
+          "badges": []
+        },
+        {
+          "rank": 8,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "乙爱丽丝",
+          "native": "乙アリス",
+          "romaji": "Alice Otsu",
+          "canonicalKey": "乙アリス",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/otu_arisu.jpg",
+          "workCount": 1226,
+          "badges": []
+        },
+        {
+          "rank": 9,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "逢泽美优",
+          "native": "逢沢みゆ",
+          "romaji": "Miyu Aizawa",
+          "canonicalKey": "逢沢みゆ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/aizawa_miyu.jpg",
+          "workCount": 530,
+          "badges": []
+        },
+        {
+          "rank": 10,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "松本一香",
+          "native": "松本いちか",
+          "romaji": "Ichika Matsumoto",
+          "canonicalKey": "松本いちか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/matumoto_itika.jpg",
+          "workCount": 1697,
+          "badges": []
+        },
+        {
+          "rank": 11,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "濑户环奈",
+          "native": "瀬戸環奈",
+          "romaji": "Kanna Seto",
+          "canonicalKey": "瀬戸環奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/seto_kanna.jpg",
+          "workCount": 116,
+          "badges": []
+        },
+        {
+          "rank": 12,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "北冈果林",
+          "native": "北岡果林",
+          "romaji": "Karin Kitaoka",
+          "canonicalKey": "北岡果林",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kitaoka_karin.jpg",
+          "workCount": 513,
+          "badges": []
+        },
+        {
+          "rank": 13,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "胡桃樱",
+          "native": "胡桃さくら",
+          "romaji": "Sakura Kurumi",
+          "canonicalKey": "胡桃さくら",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kurumi_sakura.jpg",
+          "workCount": 521,
+          "badges": []
+        },
+        {
+          "rank": 14,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "天马唯",
+          "native": "天馬ゆい",
+          "romaji": "Yui Tenma",
+          "canonicalKey": "天馬ゆい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tenma_yui.jpg",
+          "workCount": 989,
+          "badges": []
+        },
+        {
+          "rank": 15,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "吉根柚莉爱",
+          "native": "吉根ゆりあ",
+          "romaji": "Yuria Yoshine",
+          "canonicalKey": "吉根ゆりあ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yoshine_yuria.jpg",
+          "workCount": 1163,
+          "badges": []
+        },
+        {
+          "rank": 16,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "优梨真奈",
+          "native": "優梨まいな",
+          "romaji": "Maina Yuri",
+          "canonicalKey": "優梨まいな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yuuri_maina.jpg",
+          "workCount": 909,
+          "badges": []
+        },
+        {
+          "rank": 17,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "河北彩花（河北彩伽）",
+          "native": "河北彩花（河北彩伽）",
+          "romaji": "",
+          "canonicalKey": "河北彩花(河北彩伽)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kawakita_saika.jpg",
+          "workCount": 289,
+          "badges": []
+        },
+        {
+          "rank": 18,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小那海彩",
+          "native": "小那海あや",
+          "romaji": "Aya Onami",
+          "canonicalKey": "小那海あや",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/onami_aya.jpg",
+          "workCount": 462,
+          "badges": []
+        },
+        {
+          "rank": 19,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "Nia（伊東める）",
+          "native": "Nia（伊東める）",
+          "romaji": "",
+          "canonicalKey": "nia(伊東める)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/itou_meru.jpg",
+          "workCount": 412,
+          "badges": []
+        },
+        {
+          "rank": 20,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "新井理玛",
+          "native": "新井リマ",
+          "romaji": "Rima Arai",
+          "canonicalKey": "新井リマ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/arai_rima.jpg",
+          "workCount": 722,
+          "badges": []
+        },
+        {
+          "rank": 21,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "美咲佳奈",
+          "native": "美咲かんな",
+          "romaji": "Kanna Misaki",
+          "canonicalKey": "美咲かんな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/misaki_kanna.jpg",
+          "workCount": 976,
+          "badges": []
+        },
+        {
+          "rank": 22,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "柏木小夏",
+          "native": "柏木こなつ",
+          "romaji": "Konatsu Kashiwagi",
+          "canonicalKey": "柏木こなつ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kasiwagi_konatu.jpg",
+          "workCount": 652,
+          "badges": []
+        },
+        {
+          "rank": 23,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "篠田优",
+          "native": "篠田ゆう",
+          "romaji": "Yu Shinoda",
+          "canonicalKey": "篠田ゆう",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sinoda_yuu.jpg",
+          "workCount": 2067,
+          "badges": []
+        },
+        {
+          "rank": 24,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "水原美苑",
+          "native": "水原みその",
+          "romaji": "Misono Mizuhara",
+          "canonicalKey": "水原みその",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mizuhara_misono.jpg",
+          "workCount": 725,
+          "badges": []
+        },
+        {
+          "rank": 25,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "仓本堇",
+          "native": "倉本すみれ",
+          "romaji": "Sumire Kuramoto",
+          "canonicalKey": "倉本すみれ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kuramoto_sumire.jpg",
+          "workCount": 997,
+          "badges": []
+        },
+        {
+          "rank": 26,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "木下ひまり（花沢ひまり）",
+          "native": "木下ひまり（花沢ひまり）",
+          "romaji": "",
+          "canonicalKey": "木下ひまり(花沢ひまり)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kinosita_himari.jpg",
+          "workCount": 1430,
+          "badges": []
+        },
+        {
+          "rank": 27,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "依本诗织",
+          "native": "依本しおり",
+          "romaji": "Shiori Yorimoto",
+          "canonicalKey": "依本しおり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yorimoto_siori.jpg",
+          "workCount": 191,
+          "badges": []
+        },
+        {
+          "rank": 28,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "有冈美羽",
+          "native": "有岡みう",
+          "romaji": "Miu Arioka",
+          "canonicalKey": "有岡みう",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/arioka_miu.jpg",
+          "workCount": 722,
+          "badges": []
+        },
+        {
+          "rank": 29,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "虹村由美",
+          "native": "虹村ゆみ",
+          "romaji": "Yumi Nijimura",
+          "canonicalKey": "虹村ゆみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nizimura_yumi.jpg",
+          "workCount": 277,
+          "badges": []
+        },
+        {
+          "rank": 30,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "流川莉央",
+          "native": "流川莉央",
+          "romaji": "Rio Rukawa",
+          "canonicalKey": "流川莉央",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/rukawa_rio.jpg",
+          "workCount": 359,
+          "badges": []
+        },
+        {
+          "rank": 31,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "月野霞",
+          "native": "月野かすみ",
+          "romaji": "Kasumi Tsukino",
+          "canonicalKey": "月野かすみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tukino_kasumi.jpg",
+          "workCount": 801,
+          "badges": []
+        },
+        {
+          "rank": 32,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "北野未奈",
+          "native": "北野未奈",
+          "romaji": "Mina Kitano",
+          "canonicalKey": "北野未奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kitano_mina.jpg",
+          "workCount": 827,
+          "badges": []
+        },
+        {
+          "rank": 33,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "森沢かな（飯岡かなこ）",
+          "native": "森沢かな（飯岡かなこ）",
+          "romaji": "",
+          "canonicalKey": "森沢かな(飯岡かなこ)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/iioka_kanako.jpg",
+          "workCount": 1724,
+          "badges": []
+        },
+        {
+          "rank": 34,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "枢木葵",
+          "native": "枢木あおい",
+          "romaji": "Aoi Kururugi",
+          "canonicalKey": "枢木あおい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kururugi_aoi.jpg",
+          "workCount": 1350,
+          "badges": []
+        },
+        {
+          "rank": 35,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "东条夏",
+          "native": "東條なつ",
+          "romaji": "Natsu Tojo",
+          "canonicalKey": "東條なつ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/toujyou_natu.jpg",
+          "workCount": 885,
+          "badges": []
+        },
+        {
+          "rank": 36,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "田中宁宁",
+          "native": "田中ねね",
+          "romaji": "Nene Tanaka",
+          "canonicalKey": "田中ねね",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tanaka_nene.jpg",
+          "workCount": 1109,
+          "badges": []
+        },
+        {
+          "rank": 37,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "波多野结衣",
+          "native": "波多野結衣",
+          "romaji": "Yui Hatano",
+          "canonicalKey": "波多野結衣",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hatano_yui.jpg",
+          "workCount": 3958,
+          "badges": []
+        },
+        {
+          "rank": 38,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "月乃露娜",
+          "native": "月乃ルナ",
+          "romaji": "Luna Tsukino",
+          "canonicalKey": "月乃ルナ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tukino_runa2.jpg",
+          "workCount": 772,
+          "badges": []
+        },
+        {
+          "rank": 39,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "宍户里帆",
+          "native": "宍戸里帆",
+          "romaji": "Riho Shishido",
+          "canonicalKey": "宍戸里帆",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sisido_riho.jpg",
+          "workCount": 437,
+          "badges": []
+        },
+        {
+          "rank": 40,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小日向みゆう（清原みゆう）",
+          "native": "小日向みゆう（清原みゆう）",
+          "romaji": "",
+          "canonicalKey": "小日向みゆう(清原みゆう)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kiyohara_miyuu.jpg",
+          "workCount": 190,
+          "badges": []
+        },
+        {
+          "rank": 41,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "辻井穗乃香",
+          "native": "辻井ほのか",
+          "romaji": "Honoka Tsujii",
+          "canonicalKey": "辻井ほのか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tuzii_honoka.jpg",
+          "workCount": 916,
+          "badges": []
+        },
+        {
+          "rank": 42,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "鹫尾芽衣",
+          "native": "鷲尾めい",
+          "romaji": "Mei Washio",
+          "canonicalKey": "鷲尾めい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/wasio_mei.jpg",
+          "workCount": 302,
+          "badges": []
+        },
+        {
+          "rank": 43,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "大槻响",
+          "native": "大槻ひびき",
+          "romaji": "Hibiki Otsuki",
+          "canonicalKey": "大槻ひびき",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/ootuki_hibiki.jpg",
+          "workCount": 2616,
+          "badges": []
+        },
+        {
+          "rank": 44,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "AIKA",
+          "native": "AIKA",
+          "romaji": "AIKA",
+          "canonicalKey": "aika",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/aika3.jpg",
+          "workCount": 1651,
+          "badges": []
+        },
+        {
+          "rank": 45,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "川越仁子",
+          "native": "川越にこ",
+          "romaji": "Niko Kawagoe",
+          "canonicalKey": "川越にこ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kawagoe_niko.jpg",
+          "workCount": 157,
+          "badges": []
+        },
+        {
+          "rank": 46,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "末广纯",
+          "native": "末広純",
+          "romaji": "Jun Suehiro",
+          "canonicalKey": "末広純",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/suehiro_zyun.jpg",
+          "workCount": 760,
+          "badges": []
+        },
+        {
+          "rank": 47,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "椿里香",
+          "native": "椿りか",
+          "romaji": "Rika Tsubaki",
+          "canonicalKey": "椿りか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tubaki_rika.jpg",
+          "workCount": 999,
+          "badges": []
+        },
+        {
+          "rank": 48,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "佐藤ののか（加藤ももか）",
+          "native": "佐藤ののか（加藤ももか）",
+          "romaji": "",
+          "canonicalKey": "佐藤ののか(加藤ももか)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/katou_momoka.jpg",
+          "workCount": 1077,
+          "badges": []
+        },
+        {
+          "rank": 49,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "宝田萌奈美",
+          "native": "宝田もなみ",
+          "romaji": "Monami Takarada",
+          "canonicalKey": "宝田もなみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/takarada_monami.jpg",
+          "workCount": 908,
+          "badges": []
+        },
+        {
+          "rank": 50,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "梦乃爱华",
+          "native": "夢乃あいか",
+          "romaji": "Aika Yumeno",
+          "canonicalKey": "夢乃あいか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yumeno_aika.jpg",
+          "workCount": 565,
+          "badges": []
+        },
+        {
+          "rank": 51,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "彩月七绪",
+          "native": "彩月七緒",
+          "romaji": "Nao Satsuki",
+          "canonicalKey": "彩月七緒",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/satuki_nao.jpg",
+          "workCount": 120,
+          "badges": []
+        },
+        {
+          "rank": 52,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "都月留依沙",
+          "native": "都月るいさ",
+          "romaji": "Ruisa Totsuki",
+          "canonicalKey": "都月るいさ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/totuki_ruisa.jpg",
+          "workCount": 444,
+          "badges": []
+        },
+        {
+          "rank": 53,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "三上悠亚",
+          "native": "三上悠亜",
+          "romaji": "Yua Mikami",
+          "canonicalKey": "三上悠亜",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mikami_yua.jpg",
+          "workCount": 424,
+          "badges": []
+        },
+        {
+          "rank": 54,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "新村明里",
+          "native": "新村あかり",
+          "romaji": "Akari Niimura",
+          "canonicalKey": "新村あかり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/niimura_akari.jpg",
+          "workCount": 1504,
+          "badges": []
+        },
+        {
+          "rank": 55,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "姬咲花",
+          "native": "姫咲はな",
+          "romaji": "Hana Himesaki",
+          "canonicalKey": "姫咲はな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/himesaki_hana.jpg",
+          "workCount": 1092,
+          "badges": []
+        },
+        {
+          "rank": 56,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "葵丽娜",
+          "native": "あおいれな",
+          "romaji": "Rena Aoi",
+          "canonicalKey": "あおいれな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/aoi_rena.jpg",
+          "workCount": 1273,
+          "badges": []
+        },
+        {
+          "rank": 57,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "藤森里穗",
+          "native": "藤森里穂",
+          "romaji": "Riho Fujimori",
+          "canonicalKey": "藤森里穂",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/huzimori_riho.jpg",
+          "workCount": 895,
+          "badges": []
+        },
+        {
+          "rank": 58,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "三田真铃",
+          "native": "三田真鈴",
+          "romaji": "Marin Mita",
+          "canonicalKey": "三田真鈴",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mita_marin.jpg",
+          "workCount": 151,
+          "badges": []
+        },
+        {
+          "rank": 59,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "稻场流花",
+          "native": "稲場るか",
+          "romaji": "Ruka Inaba",
+          "canonicalKey": "稲場るか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/inaba_ruka.jpg",
+          "workCount": 1073,
+          "badges": []
+        },
+        {
+          "rank": 60,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "枫风爱",
+          "native": "楓ふうあ",
+          "romaji": "Fua Kaede",
+          "canonicalKey": "楓ふうあ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kaede_huua.jpg",
+          "workCount": 245,
+          "badges": []
+        },
+        {
+          "rank": 61,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "浜崎真绪",
+          "native": "浜崎真緒",
+          "romaji": "Mao Hamasaki",
+          "canonicalKey": "浜崎真緒",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hamasaki_mao.jpg",
+          "workCount": 2165,
+          "badges": []
+        },
+        {
+          "rank": 62,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "七森莉莉",
+          "native": "七ツ森りり",
+          "romaji": "Riri Nanatsumori",
+          "canonicalKey": "七ツ森りり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nanatumori_riri.jpg",
+          "workCount": 275,
+          "badges": []
+        },
+        {
+          "rank": 63,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "miru",
+          "native": "miru",
+          "romaji": "miru",
+          "canonicalKey": "miru",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miru2.jpg",
+          "workCount": 272,
+          "badges": []
+        },
+        {
+          "rank": 64,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "浅野心",
+          "native": "浅野こころ",
+          "romaji": "Kokoro Asano",
+          "canonicalKey": "浅野こころ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/asano_kokoro.jpg",
+          "workCount": 144,
+          "badges": []
+        },
+        {
+          "rank": 65,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "奥田咲",
+          "native": "奥田咲",
+          "romaji": "Saki Okuda",
+          "canonicalKey": "奥田咲",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/okuda_saki.jpg",
+          "workCount": 657,
+          "badges": []
+        },
+        {
+          "rank": 66,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "神宫寺奈绪",
+          "native": "神宮寺ナオ",
+          "romaji": "Nao Jinguji",
+          "canonicalKey": "神宮寺ナオ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/zinguuzi_nao.jpg",
+          "workCount": 819,
+          "badges": []
+        },
+        {
+          "rank": 67,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "安达夕莉",
+          "native": "安達夕莉",
+          "romaji": "Yuri Adachi",
+          "canonicalKey": "安達夕莉",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/adati_yuuri.jpg",
+          "workCount": 134,
+          "badges": []
+        },
+        {
+          "rank": 68,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "花狩舞",
+          "native": "花狩まい",
+          "romaji": "Mai Hanagari",
+          "canonicalKey": "花狩まい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kagari_mai.jpg",
+          "workCount": 639,
+          "badges": []
+        },
+        {
+          "rank": 69,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "花守夏步",
+          "native": "花守夏歩",
+          "romaji": "Kaho Hanamori",
+          "canonicalKey": "花守夏歩",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hanamori_kaho.jpg",
+          "workCount": 207,
+          "badges": []
+        },
+        {
+          "rank": 70,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "永濑唯",
+          "native": "永瀬ゆい",
+          "romaji": "Yui Nagase",
+          "canonicalKey": "永瀬ゆい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nagase_yui2.jpg",
+          "workCount": 871,
+          "badges": []
+        },
+        {
+          "rank": 71,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "石原希望",
+          "native": "石原希望",
+          "romaji": "Nozomi Ishihara",
+          "canonicalKey": "石原希望",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/isihara_nozomi2.jpg",
+          "workCount": 492,
+          "badges": []
+        },
+        {
+          "rank": 72,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "推川悠里",
+          "native": "推川ゆうり",
+          "romaji": "Yuri Oshikawa",
+          "canonicalKey": "推川ゆうり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/osikawa_yuuri.jpg",
+          "workCount": 1099,
+          "badges": []
+        },
+        {
+          "rank": 73,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "松本菜奈实",
+          "native": "松本菜奈実",
+          "romaji": "Nanami Matsumoto",
+          "canonicalKey": "松本菜奈実",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/matumoto_nanami.jpg",
+          "workCount": 893,
+          "badges": []
+        },
+        {
+          "rank": 74,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "黑岛玲衣",
+          "native": "黒島玲衣",
+          "romaji": "Rei Kuroshima",
+          "canonicalKey": "黒島玲衣",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kurosima_rei.jpg",
+          "workCount": 239,
+          "badges": []
+        },
+        {
+          "rank": 75,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "七海ひな（七瀬ひな）",
+          "native": "七海ひな（七瀬ひな）",
+          "romaji": "",
+          "canonicalKey": "七海ひな(七瀬ひな)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nanase_hina.jpg",
+          "workCount": 292,
+          "badges": []
+        },
+        {
+          "rank": 76,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "明日叶三叶",
+          "native": "明日葉みつは",
+          "romaji": "Mitsuha Ashitaba",
+          "canonicalKey": "明日葉みつは",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/asitaba_mituha.jpg",
+          "workCount": 131,
+          "badges": []
+        },
+        {
+          "rank": 77,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "天月梓",
+          "native": "天月あず",
+          "romaji": "Azusa Amatsuki",
+          "canonicalKey": "天月あず",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/amatuki_azu.jpg",
+          "workCount": 363,
+          "badges": []
+        },
+        {
+          "rank": 78,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小花暖",
+          "native": "小花のん",
+          "romaji": "Non Kohana",
+          "canonicalKey": "小花のん",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/ohana_non.jpg",
+          "workCount": 732,
+          "badges": []
+        },
+        {
+          "rank": 79,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "百永沙里奈",
+          "native": "百永さりな",
+          "romaji": "Sarina Momonaga",
+          "canonicalKey": "百永さりな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/momonaga_sarina.jpg",
+          "workCount": 665,
+          "badges": []
+        },
+        {
+          "rank": 80,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "田野忧",
+          "native": "田野憂",
+          "romaji": "Yu Tano",
+          "canonicalKey": "田野憂",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tano_yuu.jpg",
+          "workCount": 152,
+          "badges": []
+        },
+        {
+          "rank": 81,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "白上咲花",
+          "native": "白上咲花",
+          "romaji": "Saki Shirakami",
+          "canonicalKey": "白上咲花",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sirakami_emika.jpg",
+          "workCount": 118,
+          "badges": []
+        },
+        {
+          "rank": 82,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小梅惠奈",
+          "native": "小梅えな",
+          "romaji": "Ena Koume",
+          "canonicalKey": "小梅えな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/koume_ena.jpg",
+          "workCount": 771,
+          "badges": []
+        },
+        {
+          "rank": 83,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "逢见莉香",
+          "native": "逢見リカ",
+          "romaji": "Rika Aimi",
+          "canonicalKey": "逢見リカ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/aimi_rika.jpg",
+          "workCount": 741,
+          "badges": []
+        },
+        {
+          "rank": 84,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "榊原萌",
+          "native": "榊原萌",
+          "romaji": "Moe Sakakibara",
+          "canonicalKey": "榊原萌",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sakakibara_moe.jpg",
+          "workCount": 106,
+          "badges": []
+        },
+        {
+          "rank": 85,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "金松季步",
+          "native": "金松季歩",
+          "romaji": "Kiho Kanematsu",
+          "canonicalKey": "金松季歩",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kanematu_kiho.jpg",
+          "workCount": 133,
+          "badges": []
+        },
+        {
+          "rank": 86,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "有村希",
+          "native": "有村のぞみ",
+          "romaji": "Nozomi Arimura",
+          "canonicalKey": "有村のぞみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/arimura_nozomi.jpg",
+          "workCount": 943,
+          "badges": []
+        },
+        {
+          "rank": 87,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小宵虎南",
+          "native": "小宵こなん",
+          "romaji": "Konan Koyoi",
+          "canonicalKey": "小宵こなん",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/koyoi_konan.jpg",
+          "workCount": 217,
+          "badges": []
+        },
+        {
+          "rank": 88,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "本真由里",
+          "native": "本真ゆり",
+          "romaji": "Yuri Honma",
+          "canonicalKey": "本真ゆり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/honma_yuri.jpg",
+          "workCount": 999,
+          "badges": []
+        },
+        {
+          "rank": 89,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "村上悠华",
+          "native": "村上悠華",
+          "romaji": "Yuka Murakami",
+          "canonicalKey": "村上悠華",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/murakami_yuka.jpg",
+          "workCount": 133,
+          "badges": []
+        },
+        {
+          "rank": 90,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小野坂唯",
+          "native": "小野坂ゆいか",
+          "romaji": "Yuika Onosaka",
+          "canonicalKey": "小野坂ゆいか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/onosaka_yuika.jpg",
+          "workCount": 349,
+          "badges": []
+        },
+        {
+          "rank": 91,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "工藤罗拉",
+          "native": "工藤ララ",
+          "romaji": "Rala Kudo",
+          "canonicalKey": "工藤ララ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kudou_rara.jpg",
+          "workCount": 487,
+          "badges": []
+        },
+        {
+          "rank": 92,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "佐月芽衣",
+          "native": "さつき芽衣",
+          "romaji": "Mei Satsuki",
+          "canonicalKey": "さつき芽衣",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/satuki_mei3.jpg",
+          "workCount": 946,
+          "badges": []
+        },
+        {
+          "rank": 93,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "深田咏美",
+          "native": "深田えいみ",
+          "romaji": "Eimi Fukada",
+          "canonicalKey": "深田えいみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hukada_eimi.jpg",
+          "workCount": 1088,
+          "badges": []
+        },
+        {
+          "rank": 94,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "未步奈奈",
+          "native": "未歩なな",
+          "romaji": "Nana Miho",
+          "canonicalKey": "未歩なな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miho_nana.jpg",
+          "workCount": 179,
+          "badges": []
+        },
+        {
+          "rank": 95,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "幸村泉希",
+          "native": "幸村泉希",
+          "romaji": "Mizuki Yukimura",
+          "canonicalKey": "幸村泉希",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yukimura_ituki.jpg",
+          "workCount": 130,
+          "badges": []
+        },
+        {
+          "rank": 96,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "凪光",
+          "native": "凪ひかる",
+          "romaji": "Hikaru Nagi",
+          "canonicalKey": "凪ひかる",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nagi_hikaru.jpg",
+          "workCount": 121,
+          "badges": []
+        },
+        {
+          "rank": 97,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "冬爱琴音",
+          "native": "冬愛ことね",
+          "romaji": "Kotone Toa",
+          "canonicalKey": "冬愛ことね",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/toa_kotone.jpg",
+          "workCount": 855,
+          "badges": []
+        },
+        {
+          "rank": 98,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "宫城里惠",
+          "native": "宮城りえ",
+          "romaji": "Rie Miyagi",
+          "canonicalKey": "宮城りえ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miyagi_rie.jpg",
+          "workCount": 345,
+          "badges": []
+        },
+        {
+          "rank": 99,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "奏音花音",
+          "native": "奏音かのん",
+          "romaji": "Kanon Kanade",
+          "canonicalKey": "奏音かのん",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kanade_kanon.jpg",
+          "workCount": 609,
+          "badges": []
+        },
+        {
+          "rank": 100,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "云派",
+          "native": "うんぱい",
+          "romaji": "Unpai",
+          "canonicalKey": "うんぱい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/unpai.jpg",
+          "workCount": 235,
+          "badges": []
+        }
+      ]
+    },
+    {
+      "id": "rookie",
+      "label": "新人榜",
+      "source": "https://video.dmm.co.jp/av/actress/ 新人/半期榜（FANZA GraphQL PPVActressHalfMonthlyRanking）",
+      "updatedAt": "2026-12-16",
+      "items": [
+        {
+          "rank": 1,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "濑户环奈",
+          "native": "瀬戸環奈",
+          "romaji": "Kanna Seto",
+          "canonicalKey": "瀬戸環奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/seto_kanna.jpg",
+          "workCount": 116,
+          "badges": []
+        },
+        {
+          "rank": 2,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "逢泽美优",
+          "native": "逢沢みゆ",
+          "romaji": "Miyu Aizawa",
+          "canonicalKey": "逢沢みゆ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/aizawa_miyu.jpg",
+          "workCount": 530,
+          "badges": []
+        },
+        {
+          "rank": 3,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "北冈果林",
+          "native": "北岡果林",
+          "romaji": "Karin Kitaoka",
+          "canonicalKey": "北岡果林",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kitaoka_karin.jpg",
+          "workCount": 513,
+          "badges": []
+        },
+        {
+          "rank": 4,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "彩月七绪",
+          "native": "彩月七緒",
+          "romaji": "Nao Satsuki",
+          "canonicalKey": "彩月七緒",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/satuki_nao.jpg",
+          "workCount": 120,
+          "badges": []
+        },
+        {
+          "rank": 5,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "美园和花",
+          "native": "美園和花",
+          "romaji": "Waka Misono",
+          "canonicalKey": "美園和花",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/misono_waka.jpg",
+          "workCount": 1451,
+          "badges": []
+        },
+        {
+          "rank": 6,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "松本一香",
+          "native": "松本いちか",
+          "romaji": "Ichika Matsumoto",
+          "canonicalKey": "松本いちか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/matumoto_itika.jpg",
+          "workCount": 1697,
+          "badges": []
+        },
+        {
+          "rank": 7,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小野坂唯",
+          "native": "小野坂ゆいか",
+          "romaji": "Yuika Onosaka",
+          "canonicalKey": "小野坂ゆいか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/onosaka_yuika.jpg",
+          "workCount": 349,
+          "badges": []
+        },
+        {
+          "rank": 8,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "沙月惠奈",
+          "native": "沙月恵奈",
+          "romaji": "Ena Satsuki",
+          "canonicalKey": "沙月恵奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/satuki_ena.jpg",
+          "workCount": 1193,
+          "badges": []
+        },
+        {
+          "rank": 9,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "河北彩花（河北彩伽）",
+          "native": "河北彩花（河北彩伽）",
+          "romaji": "",
+          "canonicalKey": "河北彩花(河北彩伽)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kawakita_saika.jpg",
+          "workCount": 289,
+          "badges": []
+        },
+        {
+          "rank": 10,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "柏木小夏",
+          "native": "柏木こなつ",
+          "romaji": "Konatsu Kashiwagi",
+          "canonicalKey": "柏木こなつ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kasiwagi_konatu.jpg",
+          "workCount": 652,
+          "badges": []
+        },
+        {
+          "rank": 11,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "木下ひまり（花沢ひまり）",
+          "native": "木下ひまり（花沢ひまり）",
+          "romaji": "",
+          "canonicalKey": "木下ひまり(花沢ひまり)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kinosita_himari.jpg",
+          "workCount": 1430,
+          "badges": []
+        },
+        {
+          "rank": 12,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "波多野结衣",
+          "native": "波多野結衣",
+          "romaji": "Yui Hatano",
+          "canonicalKey": "波多野結衣",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hatano_yui.jpg",
+          "workCount": 3958,
+          "badges": []
+        },
+        {
+          "rank": 13,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "川越仁子",
+          "native": "川越にこ",
+          "romaji": "Niko Kawagoe",
+          "canonicalKey": "川越にこ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kawagoe_niko.jpg",
+          "workCount": 157,
+          "badges": []
+        },
+        {
+          "rank": 14,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "梦乃爱华",
+          "native": "夢乃あいか",
+          "romaji": "Aika Yumeno",
+          "canonicalKey": "夢乃あいか",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yumeno_aika.jpg",
+          "workCount": 565,
+          "badges": []
+        },
+        {
+          "rank": 15,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小日向みゆう（清原みゆう）",
+          "native": "小日向みゆう（清原みゆう）",
+          "romaji": "",
+          "canonicalKey": "小日向みゆう(清原みゆう)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kiyohara_miyuu.jpg",
+          "workCount": 190,
+          "badges": []
+        },
+        {
+          "rank": 16,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "miru",
+          "native": "miru",
+          "romaji": "miru",
+          "canonicalKey": "miru",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miru2.jpg",
+          "workCount": 272,
+          "badges": []
+        },
+        {
+          "rank": 17,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "浅野心",
+          "native": "浅野こころ",
+          "romaji": "Kokoro Asano",
+          "canonicalKey": "浅野こころ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/asano_kokoro.jpg",
+          "workCount": 144,
+          "badges": []
+        },
+        {
+          "rank": 18,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "弥生美月",
+          "native": "弥生みづき",
+          "romaji": "Mizuki Yayoi",
+          "canonicalKey": "弥生みづき",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/yayoi_miduki.jpg",
+          "workCount": 1460,
+          "badges": []
+        },
+        {
+          "rank": 19,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "天马唯",
+          "native": "天馬ゆい",
+          "romaji": "Yui Tenma",
+          "canonicalKey": "天馬ゆい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tenma_yui.jpg",
+          "workCount": 989,
+          "badges": []
+        },
+        {
+          "rank": 20,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "石川澪",
+          "native": "石川澪",
+          "romaji": "Mio Ishikawa",
+          "canonicalKey": "石川澪",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/isikawa_mio.jpg",
+          "workCount": 187,
+          "badges": []
+        },
+        {
+          "rank": 21,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "花守夏步",
+          "native": "花守夏歩",
+          "romaji": "Kaho Hanamori",
+          "canonicalKey": "花守夏歩",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/hanamori_kaho.jpg",
+          "workCount": 207,
+          "badges": []
+        },
+        {
+          "rank": 22,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "鹫尾芽衣",
+          "native": "鷲尾めい",
+          "romaji": "Mei Washio",
+          "canonicalKey": "鷲尾めい",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/wasio_mei.jpg",
+          "workCount": 302,
+          "badges": []
+        },
+        {
+          "rank": 23,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "枫风爱",
+          "native": "楓ふうあ",
+          "romaji": "Fua Kaede",
+          "canonicalKey": "楓ふうあ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kaede_huua.jpg",
+          "workCount": 245,
+          "badges": []
+        },
+        {
+          "rank": 24,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "北野未奈",
+          "native": "北野未奈",
+          "romaji": "Mina Kitano",
+          "canonicalKey": "北野未奈",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kitano_mina.jpg",
+          "workCount": 827,
+          "badges": []
+        },
+        {
+          "rank": 25,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "乙爱丽丝",
+          "native": "乙アリス",
+          "romaji": "Alice Otsu",
+          "canonicalKey": "乙アリス",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/otu_arisu.jpg",
+          "workCount": 1226,
+          "badges": []
+        },
+        {
+          "rank": 26,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "美咲佳奈",
+          "native": "美咲かんな",
+          "romaji": "Kanna Misaki",
+          "canonicalKey": "美咲かんな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/misaki_kanna.jpg",
+          "workCount": 976,
+          "badges": []
+        },
+        {
+          "rank": 27,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "三田真铃",
+          "native": "三田真鈴",
+          "romaji": "Marin Mita",
+          "canonicalKey": "三田真鈴",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mita_marin.jpg",
+          "workCount": 151,
+          "badges": []
+        },
+        {
+          "rank": 28,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "三上悠亚",
+          "native": "三上悠亜",
+          "romaji": "Yua Mikami",
+          "canonicalKey": "三上悠亜",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mikami_yua.jpg",
+          "workCount": 424,
+          "badges": []
+        },
+        {
+          "rank": 29,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "森沢かな（飯岡かなこ）",
+          "native": "森沢かな（飯岡かなこ）",
+          "romaji": "",
+          "canonicalKey": "森沢かな(飯岡かなこ)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/iioka_kanako.jpg",
+          "workCount": 1724,
+          "badges": []
+        },
+        {
+          "rank": 30,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "月野霞",
+          "native": "月野かすみ",
+          "romaji": "Kasumi Tsukino",
+          "canonicalKey": "月野かすみ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/tukino_kasumi.jpg",
+          "workCount": 801,
+          "badges": []
+        },
+        {
+          "rank": 31,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "七森莉莉",
+          "native": "七ツ森りり",
+          "romaji": "Riri Nanatsumori",
+          "canonicalKey": "七ツ森りり",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/nanatumori_riri.jpg",
+          "workCount": 275,
+          "badges": []
+        },
+        {
+          "rank": 32,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "羽月乃苍",
+          "native": "羽月乃蒼",
+          "romaji": "Noa Hazuki",
+          "canonicalKey": "羽月乃蒼",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/haruna_noa.jpg",
+          "workCount": 521,
+          "badges": []
+        },
+        {
+          "rank": 33,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "安达夕莉",
+          "native": "安達夕莉",
+          "romaji": "Yuri Adachi",
+          "canonicalKey": "安達夕莉",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/adati_yuuri.jpg",
+          "workCount": 134,
+          "badges": []
+        },
+        {
+          "rank": 34,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "未步奈奈",
+          "native": "未歩なな",
+          "romaji": "Nana Miho",
+          "canonicalKey": "未歩なな",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miho_nana.jpg",
+          "workCount": 179,
+          "badges": []
+        },
+        {
+          "rank": 35,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "金松季步",
+          "native": "金松季歩",
+          "romaji": "Kiho Kanematsu",
+          "canonicalKey": "金松季歩",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kanematu_kiho.jpg",
+          "workCount": 133,
+          "badges": []
+        },
+        {
+          "rank": 36,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "小宵虎南",
+          "native": "小宵こなん",
+          "romaji": "Konan Koyoi",
+          "canonicalKey": "小宵こなん",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/koyoi_konan.jpg",
+          "workCount": 217,
+          "badges": []
+        },
+        {
+          "rank": 37,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "仓本堇",
+          "native": "倉本すみれ",
+          "romaji": "Sumire Kuramoto",
+          "canonicalKey": "倉本すみれ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/kuramoto_sumire.jpg",
+          "workCount": 997,
+          "badges": []
+        },
+        {
+          "rank": 38,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "榊原萌",
+          "native": "榊原萌",
+          "romaji": "Moe Sakakibara",
+          "canonicalKey": "榊原萌",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sakakibara_moe.jpg",
+          "workCount": 106,
+          "badges": []
+        },
+        {
+          "rank": 39,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "白上咲花",
+          "native": "白上咲花",
+          "romaji": "Saki Shirakami",
+          "canonicalKey": "白上咲花",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sirakami_emika.jpg",
+          "workCount": 118,
+          "badges": []
+        },
+        {
+          "rank": 40,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "宍户里帆",
+          "native": "宍戸里帆",
+          "romaji": "Riho Shishido",
+          "canonicalKey": "宍戸里帆",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/sisido_riho.jpg",
+          "workCount": 437,
+          "badges": []
+        },
+        {
+          "rank": 41,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "石原希望",
+          "native": "石原希望",
+          "romaji": "Nozomi Ishihara",
+          "canonicalKey": "石原希望",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/isihara_nozomi2.jpg",
+          "workCount": 492,
+          "badges": []
+        },
+        {
+          "rank": 42,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "明日叶三叶",
+          "native": "明日葉みつは",
+          "romaji": "Mitsuha Ashitaba",
+          "canonicalKey": "明日葉みつは",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/asitaba_mituha.jpg",
+          "workCount": 131,
+          "badges": []
+        },
+        {
+          "rank": 43,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "森日向子",
+          "native": "森日向子",
+          "romaji": "Hinako Mori",
+          "canonicalKey": "森日向子",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/mori_hinako.jpg",
+          "workCount": 974,
+          "badges": []
+        },
+        {
+          "rank": 44,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "村上悠华",
+          "native": "村上悠華",
+          "romaji": "Yuka Murakami",
+          "canonicalKey": "村上悠華",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/murakami_yuka.jpg",
+          "workCount": 133,
+          "badges": []
+        },
+        {
+          "rank": 45,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "宫城里惠",
+          "native": "宮城りえ",
+          "romaji": "Rie Miyagi",
+          "canonicalKey": "宮城りえ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/miyagi_rie.jpg",
+          "workCount": 345,
+          "badges": []
+        },
+        {
+          "rank": 46,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "大槻响",
+          "native": "大槻ひびき",
+          "romaji": "Hibiki Otsuki",
+          "canonicalKey": "大槻ひびき",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/ootuki_hibiki.jpg",
+          "workCount": 2616,
+          "badges": []
+        },
+        {
+          "rank": 47,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "末广纯",
+          "native": "末広純",
+          "romaji": "Jun Suehiro",
+          "canonicalKey": "末広純",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/suehiro_zyun.jpg",
+          "workCount": 760,
+          "badges": []
+        },
+        {
+          "rank": 48,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "五条恋",
+          "native": "五条恋",
+          "romaji": "Ren Gojo",
+          "canonicalKey": "五条恋",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/gozyou_ren.jpg",
+          "workCount": 128,
+          "badges": []
+        },
+        {
+          "rank": 49,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "Nia（伊東める）",
+          "native": "Nia（伊東める）",
+          "romaji": "",
+          "canonicalKey": "nia(伊東める)",
+          "matchedDict": false,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/itou_meru.jpg",
+          "workCount": 412,
+          "badges": []
+        },
+        {
+          "rank": 50,
+          "rankDelta": 0,
+          "isNew": false,
+          "zh": "东条夏",
+          "native": "東條なつ",
+          "romaji": "Natsu Tojo",
+          "canonicalKey": "東條なつ",
+          "matchedDict": true,
+          "avatarUrl": "https://awsimgsrc.dmm.co.jp/pics_dig/mono/actjpgs/toujyou_natu.jpg",
+          "workCount": 885,
+          "badges": []
+        }
+      ]
+    },
+    {
+      "id": "tags",
+      "label": "特征标签榜",
+      "source": "https://www.av-league.com/actress-taglist.html",
+      "updatedAt": "2026-12-17",
+      "subBoards": [
+        {
+          "id": "boobs",
+          "label": "巨乳",
+          "sourceTagId": 27,
+          "source": "https://www.av-league.com/actress-list/ctag/27_all_default_1.html",
+          "items": [
+            {
+              "rank": 1,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "浜崎真绪",
+              "native": "浜崎真緒",
+              "romaji": "Mao Hamasaki",
+              "canonicalKey": "浜崎真緒",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6866/6e63d56ce8bdcdd8de83db38/6866-0.webp",
+              "workCount": 2163,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 2163本",
+                  "value": 2163
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "篠田优",
+              "native": "篠田ゆう",
+              "romaji": "Yu Shinoda",
+              "canonicalKey": "篠田ゆう",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/4575/0e528cd375d2b5844ba7bf34/4575-0.webp",
+              "workCount": 2068,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 2068本",
+                  "value": 2068
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "莲实克蕾儿",
+              "native": "蓮実クレア",
+              "romaji": "Claire Hasumi",
+              "canonicalKey": "蓮実クレア",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6706/14d0f62538f971e9113539c1/6706-0.webp",
+              "workCount": 1740,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1740本",
+                  "value": 1740
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 4,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "森泽佳奈",
+              "native": "森沢かな",
+              "romaji": "Kana Morisawa",
+              "canonicalKey": "森沢かな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/9199/7eea0bb0b3db1580207ad159/9199-0.webp",
+              "workCount": 1724,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1724本",
+                  "value": 1724
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 5,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "新村明里",
+              "native": "新村あかり",
+              "romaji": "Akari Niimura",
+              "canonicalKey": "新村あかり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6470/df4ec0a0d63d2539ee0dc6d8/6470-0.webp",
+              "workCount": 1503,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1503本",
+                  "value": 1503
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 6,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "弥生美月",
+              "native": "弥生みづき",
+              "romaji": "Mizuki Yayoi",
+              "canonicalKey": "弥生みづき",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/9482/f350530236424cc4b94ee603/9482-0.webp",
+              "workCount": 1459,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Cカップ",
+                  "value": "C"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1459本",
+                  "value": 1459
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 7,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "美园和花",
+              "native": "美園和花",
+              "romaji": "Waka Misono",
+              "canonicalKey": "美園和花",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8599/7b02d949c79930a76ad09446/8599-0.webp",
+              "workCount": 1450,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1450本",
+                  "value": 1450
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 8,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "乙爱丽丝",
+              "native": "乙アリス",
+              "romaji": "Alice Otsu",
+              "canonicalKey": "乙アリス",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33452/33452-0.webp",
+              "workCount": 1225,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1225本",
+                  "value": 1225
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 9,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "上原亚衣",
+              "native": "上原亜衣",
+              "romaji": "Ai Uehara",
+              "canonicalKey": "上原亜衣",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/1607/1607-0.webp",
+              "workCount": 1196,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1196本",
+                  "value": 1196
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 10,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "仓多真央",
+              "native": "倉多まお",
+              "romaji": "Mao Kurata",
+              "canonicalKey": "倉多まお",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/3299/b7aa2f01f36b5cd8828265af/3299-0.webp",
+              "workCount": 1196,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1196本",
+                  "value": 1196
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 11,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "沙月惠奈",
+              "native": "沙月恵奈",
+              "romaji": "Ena Satsuki",
+              "canonicalKey": "沙月恵奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33261/33261-0.webp",
+              "workCount": 1193,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1193本",
+                  "value": 1193
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 12,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "吉根柚莉爱",
+              "native": "吉根ゆりあ",
+              "romaji": "Yuria Yoshine",
+              "canonicalKey": "吉根ゆりあ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/9802/9802-0.webp",
+              "workCount": 1162,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Mカップ",
+                  "value": "M"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1162本",
+                  "value": 1162
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 13,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "八乃翼",
+              "native": "八乃つばさ",
+              "romaji": "Tsubasa Hachino",
+              "canonicalKey": "八乃つばさ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/6756/6756-0.webp",
+              "workCount": 1113,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1113本",
+                  "value": 1113
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 14,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "田中宁宁",
+              "native": "田中ねね",
+              "romaji": "Nene Tanaka",
+              "canonicalKey": "田中ねね",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32725/32725-0.webp",
+              "workCount": 1110,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1110本",
+                  "value": 1110
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 15,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "姬咲花",
+              "native": "姫咲はな",
+              "romaji": "Hana Himesaki",
+              "canonicalKey": "姫咲はな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32850/32850-0.webp",
+              "workCount": 1093,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1093本",
+                  "value": 1093
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 16,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "深田咏美",
+              "native": "深田えいみ",
+              "romaji": "Eimi Fukada",
+              "canonicalKey": "深田えいみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/7327/7327-0.webp",
+              "workCount": 1083,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1083本",
+                  "value": 1083
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 17,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "稻场流花",
+              "native": "稲場るか",
+              "romaji": "Ruka Inaba",
+              "canonicalKey": "稲場るか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/1471/1471-0.webp",
+              "workCount": 1076,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1076本",
+                  "value": 1076
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 18,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "椿里香",
+              "native": "椿りか",
+              "romaji": "Rika Tsubaki",
+              "canonicalKey": "椿りか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32758/e9a83647616175f671a3d0c6/32758-0.webp",
+              "workCount": 1000,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1000本",
+                  "value": 1000
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 19,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "本真由里",
+              "native": "本真ゆり",
+              "romaji": "Yuri Honma",
+              "canonicalKey": "本真ゆり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/7846/d7887bf03dabb5e09d5ea112/7846-0.webp",
+              "workCount": 996,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 996本",
+                  "value": 996
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 20,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐月芽衣",
+              "native": "さつき芽衣",
+              "romaji": "Mei Satsuki",
+              "canonicalKey": "さつき芽衣",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32874/66b06ad27caee3942924ff47/32874-0.webp",
+              "workCount": 946,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 946本",
+                  "value": 946
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 21,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "有村希",
+              "native": "有村のぞみ",
+              "romaji": "Nozomi Arimura",
+              "canonicalKey": "有村のぞみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/1066/8021f4776416299923469fb4/1066-0.webp",
+              "workCount": 940,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 940本",
+                  "value": 940
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 22,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "辻井穗乃香",
+              "native": "辻井ほのか",
+              "romaji": "Honoka Tsujii",
+              "canonicalKey": "辻井ほのか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/5754/edd266e6012aa19dc171404f/5754-0.webp",
+              "workCount": 910,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 910本",
+                  "value": 910
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 23,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "宝田萌奈美",
+              "native": "宝田もなみ",
+              "romaji": "Monami Takarada",
+              "canonicalKey": "宝田もなみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/5413/9736968f3e309be3ac482af4/5413-0.webp",
+              "workCount": 909,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 909本",
+                  "value": 909
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 24,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "优梨真奈",
+              "native": "優梨まいな",
+              "romaji": "Maina Yuri",
+              "canonicalKey": "優梨まいな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/9565/9565-0.webp",
+              "workCount": 909,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 909本",
+                  "value": 909
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 25,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "藤森里穗",
+              "native": "藤森里穂",
+              "romaji": "Riho Fujimori",
+              "canonicalKey": "藤森里穂",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32438/ce7612247654a098330586cf/32438-0.webp",
+              "workCount": 893,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 893本",
+                  "value": 893
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 26,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "松本菜奈实",
+              "native": "松本菜奈実",
+              "romaji": "Nanami Matsumoto",
+              "canonicalKey": "松本菜奈実",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8149/7631cf0b9cc9ca72f90f0411/8149-0.webp",
+              "workCount": 889,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 889本",
+                  "value": 889
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 27,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐藤遥希",
+              "native": "さとう遥希",
+              "romaji": "Haruki Sato",
+              "canonicalKey": "さとう遥希",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/4290/4808d93a8b2520c6b7059d04/4290-0.webp",
+              "workCount": 876,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 876本",
+                  "value": 876
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 28,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "黑川堇",
+              "native": "黒川すみれ",
+              "romaji": "Sumire Kurokawa",
+              "canonicalKey": "黒川すみれ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/3376/0f4f6b74af4a94d2e7861120/3376-0.webp",
+              "workCount": 873,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 873本",
+                  "value": 873
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 29,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "塚田诗织",
+              "native": "塚田詩織",
+              "romaji": "Shiori Tsukada",
+              "canonicalKey": "塚田詩織",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/5694/2d587dbf23787aafa6165279/5694-0.webp",
+              "workCount": 868,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 868本",
+                  "value": 868
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 30,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "一条美绪",
+              "native": "一条みお",
+              "romaji": "Mio Ichijo",
+              "canonicalKey": "一条みお",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/1351/1351-0.webp",
+              "workCount": 851,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 851本",
+                  "value": 851
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 31,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "北野未奈",
+              "native": "北野未奈",
+              "romaji": "Mina Kitano",
+              "canonicalKey": "北野未奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33730/f995a1de1c894988b6510785/33730-0.webp",
+              "workCount": 827,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 827本",
+                  "value": 827
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 32,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "神宫寺奈绪",
+              "native": "神宮寺ナオ",
+              "romaji": "Nao Jinguji",
+              "canonicalKey": "神宮寺ナオ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4899/4899-0.webp",
+              "workCount": 817,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 817本",
+                  "value": 817
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 33,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "月野霞",
+              "native": "月野かすみ",
+              "romaji": "Kasumi Tsukino",
+              "canonicalKey": "月野かすみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33154/ad3754ad6bc603fb7b54fcbb/33154-0.webp",
+              "workCount": 801,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 801本",
+                  "value": 801
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 34,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "澁谷果歩",
+              "native": "澁谷果歩",
+              "romaji": "",
+              "canonicalKey": "澁谷果歩",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/4630/4630-0.webp",
+              "workCount": 801,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Kカップ",
+                  "value": "K"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 801本",
+                  "value": 801
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 35,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小梅惠奈",
+              "native": "小梅えな",
+              "romaji": "Ena Koume",
+              "canonicalKey": "小梅えな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/3531/3531-0.webp",
+              "workCount": 766,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 766本",
+                  "value": 766
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 36,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "北川瞳",
+              "native": "北川瞳",
+              "romaji": "Hitomi Kitagawa",
+              "canonicalKey": "北川瞳",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/2965/2965-0.webp",
+              "workCount": 757,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 757本",
+                  "value": 757
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 37,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐知子",
+              "native": "佐知子",
+              "romaji": "Sachiko",
+              "canonicalKey": "佐知子",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4257/4257-0.webp",
+              "workCount": 752,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 752本",
+                  "value": 752
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 38,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "逢见莉香",
+              "native": "逢見リカ",
+              "romaji": "Rika Aimi",
+              "canonicalKey": "逢見リカ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/268/268-0.webp",
+              "workCount": 743,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 743本",
+                  "value": 743
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 39,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小花暖",
+              "native": "小花のん",
+              "romaji": "Non Kohana",
+              "canonicalKey": "小花のん",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34592/c7dd7d3caf05dcbc0813987d/34592-0.webp",
+              "workCount": 730,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 730本",
+                  "value": 730
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 40,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "水原美苑",
+              "native": "水原みその",
+              "romaji": "Misono Mizuhara",
+              "canonicalKey": "水原みその",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34127/34127-0.webp",
+              "workCount": 726,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 726本",
+                  "value": 726
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 41,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "新井理玛",
+              "native": "新井リマ",
+              "romaji": "Rima Arai",
+              "canonicalKey": "新井リマ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34016/34016-0.webp",
+              "workCount": 722,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 722本",
+                  "value": 722
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 42,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "有冈美羽",
+              "native": "有岡みう",
+              "romaji": "Miu Arioka",
+              "canonicalKey": "有岡みう",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33512/33512-0.webp",
+              "workCount": 722,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 722本",
+                  "value": 722
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 43,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "望月彩香",
+              "native": "望月あやか",
+              "romaji": "Ayaka Mochizuki",
+              "canonicalKey": "望月あやか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/17520/a23e6f1cd287fd0908afe220/17520-0.webp",
+              "workCount": 702,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 702本",
+                  "value": 702
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 44,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "岬梓",
+              "native": "岬あずさ",
+              "romaji": "Azusa Misaki",
+              "canonicalKey": "岬あずさ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8331/cdcf90f9efe25631a35193ee/8331-0.webp",
+              "workCount": 687,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 687本",
+                  "value": 687
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 45,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "橘玛丽",
+              "native": "橘メアリー",
+              "romaji": "Mary Tachibana",
+              "canonicalKey": "橘メアリー",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/5569/5569-0.webp",
+              "workCount": 680,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 680本",
+                  "value": 680
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 46,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "百永沙里奈",
+              "native": "百永さりな",
+              "romaji": "Sarina Momonaga",
+              "canonicalKey": "百永さりな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34073/a1083647a996e990a21221ba/34073-0.webp",
+              "workCount": 665,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 665本",
+                  "value": 665
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 47,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "奥田咲",
+              "native": "奥田咲",
+              "romaji": "Saki Okuda",
+              "canonicalKey": "奥田咲",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/2098/b5478019630ceb5a8cacbe39/2098-0.webp",
+              "workCount": 657,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 657本",
+                  "value": 657
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 48,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "柏木小夏",
+              "native": "柏木こなつ",
+              "romaji": "Konatsu Kashiwagi",
+              "canonicalKey": "柏木こなつ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34797/34797-0.webp",
+              "workCount": 651,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 651本",
+                  "value": 651
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 49,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "高杉麻里",
+              "native": "高杉麻里",
+              "romaji": "Mari Takasugi",
+              "canonicalKey": "高杉麻里",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/5314/5314-0.webp",
+              "workCount": 635,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 635本",
+                  "value": 635
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            },
+            {
+              "rank": 50,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "大浦真奈美",
+              "native": "大浦真奈美",
+              "romaji": "Manami Oura",
+              "canonicalKey": "大浦真奈美",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/1867/9e05b2231638dced0f485d6d/1867-0.webp",
+              "workCount": 625,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 625本",
+                  "value": 625
+                },
+                {
+                  "type": "tag",
+                  "label": "巨乳",
+                  "value": "boobs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hips",
+          "label": "巨尻",
+          "sourceTagId": 28,
+          "source": "https://www.av-league.com/actress-list/ctag/28_all_default_1.html",
+          "items": [
+            {
+              "rank": 1,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "篠田优",
+              "native": "篠田ゆう",
+              "romaji": "Yu Shinoda",
+              "canonicalKey": "篠田ゆう",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/4575/0e528cd375d2b5844ba7bf34/4575-0.webp",
+              "workCount": 2068,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 2068本",
+                  "value": 2068
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "新村明里",
+              "native": "新村あかり",
+              "romaji": "Akari Niimura",
+              "canonicalKey": "新村あかり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6470/df4ec0a0d63d2539ee0dc6d8/6470-0.webp",
+              "workCount": 1503,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1503本",
+                  "value": 1503
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "弥生美月",
+              "native": "弥生みづき",
+              "romaji": "Mizuki Yayoi",
+              "canonicalKey": "弥生みづき",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/9482/f350530236424cc4b94ee603/9482-0.webp",
+              "workCount": 1459,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Cカップ",
+                  "value": "C"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1459本",
+                  "value": 1459
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 4,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "美园和花",
+              "native": "美園和花",
+              "romaji": "Waka Misono",
+              "canonicalKey": "美園和花",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8599/7b02d949c79930a76ad09446/8599-0.webp",
+              "workCount": 1450,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1450本",
+                  "value": 1450
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 5,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "木下日葵",
+              "native": "木下ひまり",
+              "romaji": "Himari Kinoshita",
+              "canonicalKey": "木下ひまり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32645/5dbba6892e6a420e515bf100/32645-0.webp",
+              "workCount": 1430,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1430本",
+                  "value": 1430
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 6,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "水野朝阳",
+              "native": "水野朝陽",
+              "romaji": "Asahi Mizuno",
+              "canonicalKey": "水野朝陽",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/8532/8532-0.webp",
+              "workCount": 1425,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1425本",
+                  "value": 1425
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 7,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "乙爱丽丝",
+              "native": "乙アリス",
+              "romaji": "Alice Otsu",
+              "canonicalKey": "乙アリス",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33452/33452-0.webp",
+              "workCount": 1225,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1225本",
+                  "value": 1225
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 8,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "仓多真央",
+              "native": "倉多まお",
+              "romaji": "Mao Kurata",
+              "canonicalKey": "倉多まお",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/3299/b7aa2f01f36b5cd8828265af/3299-0.webp",
+              "workCount": 1196,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1196本",
+                  "value": 1196
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 9,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "吉根柚莉爱",
+              "native": "吉根ゆりあ",
+              "romaji": "Yuria Yoshine",
+              "canonicalKey": "吉根ゆりあ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/9802/9802-0.webp",
+              "workCount": 1162,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Mカップ",
+                  "value": "M"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1162本",
+                  "value": 1162
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 10,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "春菜花",
+              "native": "春菜はな",
+              "romaji": "Hana Haruna",
+              "canonicalKey": "春菜はな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/7026/7026-0.webp",
+              "workCount": 1146,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Kカップ",
+                  "value": "K"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1146本",
+                  "value": 1146
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 11,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "田中宁宁",
+              "native": "田中ねね",
+              "romaji": "Nene Tanaka",
+              "canonicalKey": "田中ねね",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32725/32725-0.webp",
+              "workCount": 1110,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1110本",
+                  "value": 1110
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 12,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "推川悠里",
+              "native": "推川ゆうり",
+              "romaji": "Yuri Oshikawa",
+              "canonicalKey": "推川ゆうり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/2158/2158-0.webp",
+              "workCount": 1099,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1099本",
+                  "value": 1099
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 13,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "姬咲花",
+              "native": "姫咲はな",
+              "romaji": "Hana Himesaki",
+              "canonicalKey": "姫咲はな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32850/32850-0.webp",
+              "workCount": 1093,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1093本",
+                  "value": 1093
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 14,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "本真由里",
+              "native": "本真ゆり",
+              "romaji": "Yuri Honma",
+              "canonicalKey": "本真ゆり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/7846/d7887bf03dabb5e09d5ea112/7846-0.webp",
+              "workCount": 996,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 996本",
+                  "value": 996
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 15,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐山爱",
+              "native": "佐山愛",
+              "romaji": "Ai Sayama",
+              "canonicalKey": "佐山愛",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/4368/c078cdfd9c0370474636d72b/4368-0.webp",
+              "workCount": 917,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 917本",
+                  "value": 917
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 16,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "优梨真奈",
+              "native": "優梨まいな",
+              "romaji": "Maina Yuri",
+              "canonicalKey": "優梨まいな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/9565/9565-0.webp",
+              "workCount": 909,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 909本",
+                  "value": 909
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 17,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "松本菜奈实",
+              "native": "松本菜奈実",
+              "romaji": "Nanami Matsumoto",
+              "canonicalKey": "松本菜奈実",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8149/7631cf0b9cc9ca72f90f0411/8149-0.webp",
+              "workCount": 889,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 889本",
+                  "value": 889
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 18,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "黑川堇",
+              "native": "黒川すみれ",
+              "romaji": "Sumire Kurokawa",
+              "canonicalKey": "黒川すみれ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/3376/0f4f6b74af4a94d2e7861120/3376-0.webp",
+              "workCount": 873,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 873本",
+                  "value": 873
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 19,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "塚田诗织",
+              "native": "塚田詩織",
+              "romaji": "Shiori Tsukada",
+              "canonicalKey": "塚田詩織",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/5694/2d587dbf23787aafa6165279/5694-0.webp",
+              "workCount": 868,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 868本",
+                  "value": 868
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 20,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "羽生亚里沙",
+              "native": "羽生アリサ",
+              "romaji": "Arisa Hanyu",
+              "canonicalKey": "羽生アリサ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32571/b3c46d5db558bb30276856f3/32571-0.webp",
+              "workCount": 833,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 833本",
+                  "value": 833
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 21,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "北野未奈",
+              "native": "北野未奈",
+              "romaji": "Mina Kitano",
+              "canonicalKey": "北野未奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33730/f995a1de1c894988b6510785/33730-0.webp",
+              "workCount": 827,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 827本",
+                  "value": 827
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 22,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "神宫寺奈绪",
+              "native": "神宮寺ナオ",
+              "romaji": "Nao Jinguji",
+              "canonicalKey": "神宮寺ナオ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4899/4899-0.webp",
+              "workCount": 817,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 817本",
+                  "value": 817
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 23,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小梅惠奈",
+              "native": "小梅えな",
+              "romaji": "Ena Koume",
+              "canonicalKey": "小梅えな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/3531/3531-0.webp",
+              "workCount": 766,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 766本",
+                  "value": 766
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 24,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "末广纯",
+              "native": "末広純",
+              "romaji": "Jun Suehiro",
+              "canonicalKey": "末広純",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34764/e2670d6fcf21779575ddc8a7/34764-0.webp",
+              "workCount": 759,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 759本",
+                  "value": 759
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 25,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "水原美苑",
+              "native": "水原みその",
+              "romaji": "Misono Mizuhara",
+              "canonicalKey": "水原みその",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34127/34127-0.webp",
+              "workCount": 726,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 726本",
+                  "value": 726
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 26,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "若宫羽月",
+              "native": "若宮はずき",
+              "romaji": "Hazuki Wakamiya",
+              "canonicalKey": "若宮はずき",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32980/32980-0.webp",
+              "workCount": 622,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 622本",
+                  "value": 622
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 27,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "尾崎绘里香",
+              "native": "尾崎えりか",
+              "romaji": "Erika Ozaki",
+              "canonicalKey": "尾崎えりか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/35310/35310-0.webp",
+              "workCount": 603,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 603本",
+                  "value": 603
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 28,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "神雪",
+              "native": "神ユキ",
+              "romaji": "Yuki Kami",
+              "canonicalKey": "神ユキ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4902/4902-0.webp",
+              "workCount": 582,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 582本",
+                  "value": 582
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 29,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "玉木久留美",
+              "native": "玉木くるみ",
+              "romaji": "Kurumi Tamaki",
+              "canonicalKey": "玉木くるみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/5635/5635-0.webp",
+              "workCount": 574,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 574本",
+                  "value": 574
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 30,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "永井マリア",
+              "native": "永井マリア",
+              "romaji": "",
+              "canonicalKey": "永井マリア",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6147/365884c91a11f3cc72110d51/6147-0.webp",
+              "workCount": 566,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 566本",
+                  "value": 566
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 31,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "根尾明里",
+              "native": "根尾あかり",
+              "romaji": "Akari Neo",
+              "canonicalKey": "根尾あかり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/6598/6598-0.webp",
+              "workCount": 554,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 554本",
+                  "value": 554
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 32,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "优月真里奈",
+              "native": "優月まりな",
+              "romaji": "Marina Yuzuki",
+              "canonicalKey": "優月まりな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/9633/9633-0.webp",
+              "workCount": 543,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Kカップ",
+                  "value": "K"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 543本",
+                  "value": 543
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 33,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "逢泽美优",
+              "native": "逢沢みゆ",
+              "romaji": "Miyu Aizawa",
+              "canonicalKey": "逢沢みゆ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/36324/ec80bf1f806b84016633f4ca/36324-0.webp",
+              "workCount": 530,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 530本",
+                  "value": 530
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 34,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "夕季ちとせ",
+              "native": "夕季ちとせ",
+              "romaji": "",
+              "canonicalKey": "夕季ちとせ",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33032/6297682ccac58672d8071a18/33032-0.webp",
+              "workCount": 523,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 523本",
+                  "value": 523
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 35,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小那海彩",
+              "native": "小那海あや",
+              "romaji": "Aya Onami",
+              "canonicalKey": "小那海あや",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/36243/b0f97729775d397bf2d44d0d/36243-0.webp",
+              "workCount": 462,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 462本",
+                  "value": 462
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 36,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "篠崎佳奈",
+              "native": "篠崎かんな",
+              "romaji": "Kanna Shinozaki",
+              "canonicalKey": "篠崎かんな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/4559/1f52ab601aebe05d5b39f0f7/4559-0.webp",
+              "workCount": 424,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 424本",
+                  "value": 424
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 37,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "二階堂ゆり",
+              "native": "二階堂ゆり",
+              "romaji": "",
+              "canonicalKey": "二階堂ゆり",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/6487/92313e12e6b5b7bb1e9c83eb/6487-0.webp",
+              "workCount": 411,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 411本",
+                  "value": 411
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 38,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "妃光",
+              "native": "妃ひかり",
+              "romaji": "Hikari Kisaki",
+              "canonicalKey": "妃ひかり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/2910/f524a2a27703fd3d911f9c70/2910-0.webp",
+              "workCount": 375,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 375本",
+                  "value": 375
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 39,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "西村ニーナ",
+              "native": "西村ニーナ",
+              "romaji": "",
+              "canonicalKey": "西村ニーナ",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/6564/6564-0.webp",
+              "workCount": 371,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 371本",
+                  "value": 371
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 40,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "若月美衣奈",
+              "native": "若月みいな",
+              "romaji": "Miina Wakatsuki",
+              "canonicalKey": "若月みいな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/10511/6d58ad9c20e16fa9b37a45e6/10511-0.webp",
+              "workCount": 367,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 367本",
+                  "value": 367
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 41,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "天月梓",
+              "native": "天月あず",
+              "romaji": "Azusa Amatsuki",
+              "canonicalKey": "天月あず",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/35563/9d4aa9a0d895fe8a5868ec60/35563-0.webp",
+              "workCount": 362,
+              "badges": [
+                {
+                  "type": "workCount",
+                  "label": "出演数 362本",
+                  "value": 362
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 42,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "流川莉央",
+              "native": "流川莉央",
+              "romaji": "Rio Rukawa",
+              "canonicalKey": "流川莉央",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34948/c609a850049e55191ffab35c/34948-0.webp",
+              "workCount": 357,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 357本",
+                  "value": 357
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 43,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小野坂唯",
+              "native": "小野坂ゆいか",
+              "romaji": "Yuika Onosaka",
+              "canonicalKey": "小野坂ゆいか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/36804/916bab4b075fd08738b3f476/36804-0.webp",
+              "workCount": 346,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 346本",
+                  "value": 346
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 44,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "宫城里惠",
+              "native": "宮城りえ",
+              "romaji": "Rie Miyagi",
+              "canonicalKey": "宮城りえ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/35364/30438d31af8654f8858dd25e/35364-0.webp",
+              "workCount": 345,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 345本",
+                  "value": 345
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 45,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "爱须心亚",
+              "native": "愛須心亜",
+              "romaji": "Shia Aisu",
+              "canonicalKey": "愛須心亜",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/167/167-0.webp",
+              "workCount": 344,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 344本",
+                  "value": 344
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 46,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "江上诗保",
+              "native": "江上しほ",
+              "romaji": "Shiho Egami",
+              "canonicalKey": "江上しほ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/1762/9d9bee95ccdda0e6de214e93/1762-0.webp",
+              "workCount": 331,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 331本",
+                  "value": 331
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 47,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "兰华",
+              "native": "蘭華",
+              "romaji": "Ranka",
+              "canonicalKey": "蘭華",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33328/33328-0.webp",
+              "workCount": 324,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 324本",
+                  "value": 324
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 48,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "美波もも",
+              "native": "美波もも",
+              "romaji": "",
+              "canonicalKey": "美波もも",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34315/5594880b61a8e37af76fe16f/34315-0.webp",
+              "workCount": 309,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 309本",
+                  "value": 309
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 49,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "永野司",
+              "native": "永野つかさ",
+              "romaji": "Tsukasa Nagano",
+              "canonicalKey": "永野つかさ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32308/49fa0734f838451ae38ce6d5/32308-0.webp",
+              "workCount": 306,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Eカップ",
+                  "value": "E"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 306本",
+                  "value": 306
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            },
+            {
+              "rank": 50,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "花柳杏奈",
+              "native": "花柳杏奈",
+              "romaji": "Anna Hanayagi",
+              "canonicalKey": "花柳杏奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34712/34712-0.webp",
+              "workCount": 297,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 297本",
+                  "value": 297
+                },
+                {
+                  "type": "tag",
+                  "label": "巨尻",
+                  "value": "hips"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paizuri",
+          "label": "乳交",
+          "sourceTagId": 40,
+          "source": "https://www.av-league.com/actress-list/ctag/40_all_default_1.html",
+          "items": [
+            {
+              "rank": 1,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "美园和花",
+              "native": "美園和花",
+              "romaji": "Waka Misono",
+              "canonicalKey": "美園和花",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/8599/7b02d949c79930a76ad09446/8599-0.webp",
+              "workCount": 1450,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1450本",
+                  "value": 1450
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "姬咲花",
+              "native": "姫咲はな",
+              "romaji": "Hana Himesaki",
+              "canonicalKey": "姫咲はな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32850/32850-0.webp",
+              "workCount": 1093,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1093本",
+                  "value": 1093
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "稻场流花",
+              "native": "稲場るか",
+              "romaji": "Ruka Inaba",
+              "canonicalKey": "稲場るか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/1471/1471-0.webp",
+              "workCount": 1076,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1076本",
+                  "value": 1076
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 4,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "椿里香",
+              "native": "椿りか",
+              "romaji": "Rika Tsubaki",
+              "canonicalKey": "椿りか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32758/e9a83647616175f671a3d0c6/32758-0.webp",
+              "workCount": 1000,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 1000本",
+                  "value": 1000
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 5,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "辻井穗乃香",
+              "native": "辻井ほのか",
+              "romaji": "Honoka Tsujii",
+              "canonicalKey": "辻井ほのか",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/5754/edd266e6012aa19dc171404f/5754-0.webp",
+              "workCount": 910,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 910本",
+                  "value": 910
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 6,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "藤森里穗",
+              "native": "藤森里穂",
+              "romaji": "Riho Fujimori",
+              "canonicalKey": "藤森里穂",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32438/ce7612247654a098330586cf/32438-0.webp",
+              "workCount": 893,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Dカップ",
+                  "value": "D"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 893本",
+                  "value": 893
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 7,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "北野未奈",
+              "native": "北野未奈",
+              "romaji": "Mina Kitano",
+              "canonicalKey": "北野未奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33730/f995a1de1c894988b6510785/33730-0.webp",
+              "workCount": 827,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 827本",
+                  "value": 827
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 8,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "月野霞",
+              "native": "月野かすみ",
+              "romaji": "Kasumi Tsukino",
+              "canonicalKey": "月野かすみ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33154/ad3754ad6bc603fb7b54fcbb/33154-0.webp",
+              "workCount": 801,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 801本",
+                  "value": 801
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 9,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小梅惠奈",
+              "native": "小梅えな",
+              "romaji": "Ena Koume",
+              "canonicalKey": "小梅えな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/3531/3531-0.webp",
+              "workCount": 766,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 766本",
+                  "value": 766
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 10,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐知子",
+              "native": "佐知子",
+              "romaji": "Sachiko",
+              "canonicalKey": "佐知子",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4257/4257-0.webp",
+              "workCount": 752,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 752本",
+                  "value": 752
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 11,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "逢见莉香",
+              "native": "逢見リカ",
+              "romaji": "Rika Aimi",
+              "canonicalKey": "逢見リカ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/268/268-0.webp",
+              "workCount": 743,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 743本",
+                  "value": 743
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 12,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小花暖",
+              "native": "小花のん",
+              "romaji": "Non Kohana",
+              "canonicalKey": "小花のん",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34592/c7dd7d3caf05dcbc0813987d/34592-0.webp",
+              "workCount": 730,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 730本",
+                  "value": 730
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 13,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "水原美苑",
+              "native": "水原みその",
+              "romaji": "Misono Mizuhara",
+              "canonicalKey": "水原みその",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34127/34127-0.webp",
+              "workCount": 726,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 726本",
+                  "value": 726
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 14,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "有冈美羽",
+              "native": "有岡みう",
+              "romaji": "Miu Arioka",
+              "canonicalKey": "有岡みう",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33512/33512-0.webp",
+              "workCount": 722,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 722本",
+                  "value": 722
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 15,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "若宫穗乃",
+              "native": "若宮穂乃",
+              "romaji": "Hono Wakamiya",
+              "canonicalKey": "若宮穂乃",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/9963/3efca541c230eb6d351987c1/9963-0.webp",
+              "workCount": 572,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 572本",
+                  "value": 572
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 16,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "羽月乃苍",
+              "native": "羽月乃蒼",
+              "romaji": "Noa Hazuki",
+              "canonicalKey": "羽月乃蒼",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/35776/35776-0.webp",
+              "workCount": 521,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 521本",
+                  "value": 521
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 17,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "高濑里奈",
+              "native": "高瀬りな",
+              "romaji": "Rina Takase",
+              "canonicalKey": "高瀬りな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33339/33339-0.webp",
+              "workCount": 514,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 514本",
+                  "value": 514
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 18,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "結城りの",
+              "native": "結城りの",
+              "romaji": "",
+              "canonicalKey": "結城りの",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/34087/34087-0.webp",
+              "workCount": 492,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 492本",
+                  "value": 492
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 19,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "伊藤舞雪",
+              "native": "伊藤舞雪",
+              "romaji": "Mayuki Ito",
+              "canonicalKey": "伊藤舞雪",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/1448/afedd5895ef8bf25be1f7739/1448-0.webp",
+              "workCount": 461,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 461本",
+                  "value": 461
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 20,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "宍户里帆",
+              "native": "宍戸里帆",
+              "romaji": "Riho Shishido",
+              "canonicalKey": "宍戸里帆",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34681/530e481ccb35cfef3c789058/34681-0.webp",
+              "workCount": 437,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 437本",
+                  "value": 437
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 21,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "夕美しおん",
+              "native": "夕美しおん",
+              "romaji": "",
+              "canonicalKey": "夕美しおん",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/9563/9563-0.webp",
+              "workCount": 417,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 417本",
+                  "value": 417
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 22,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "樱空桃",
+              "native": "桜空もも",
+              "romaji": "Momo Sakura",
+              "canonicalKey": "桜空もも",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/4179/4179-0.webp",
+              "workCount": 389,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 389本",
+                  "value": 389
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 23,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "朝倉ここな",
+              "native": "朝倉ここな",
+              "romaji": "",
+              "canonicalKey": "朝倉ここな",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/33782/33782-0.webp",
+              "workCount": 370,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 370本",
+                  "value": 370
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 24,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "楪可怜",
+              "native": "楪カレン",
+              "romaji": "Karen Yuzuriha",
+              "canonicalKey": "楪カレン",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33587/a182fd3c4e38747f91a79de4/33587-0.webp",
+              "workCount": 367,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 367本",
+                  "value": 367
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 25,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "天月梓",
+              "native": "天月あず",
+              "romaji": "Azusa Amatsuki",
+              "canonicalKey": "天月あず",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/35563/9d4aa9a0d895fe8a5868ec60/35563-0.webp",
+              "workCount": 362,
+              "badges": [
+                {
+                  "type": "workCount",
+                  "label": "出演数 362本",
+                  "value": 362
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 26,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "小野坂ゆい",
+              "native": "小野坂ゆい",
+              "romaji": "",
+              "canonicalKey": "小野坂ゆい",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/36804/916bab4b075fd08738b3f476/36804-0.webp",
+              "workCount": 346,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 346本",
+                  "value": 346
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 27,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "绫瀬心",
+              "native": "綾瀬こころ",
+              "romaji": "Kokoro Ayase",
+              "canonicalKey": "綾瀬こころ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34963/4d860eefb08abba11687f943/34963-0.webp",
+              "workCount": 340,
+              "badges": [
+                {
+                  "type": "workCount",
+                  "label": "出演数 340本",
+                  "value": 340
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 28,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "富安蕾欧娜",
+              "native": "冨安れおな",
+              "romaji": "Reona Tomiyasu",
+              "canonicalKey": "冨安れおな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34126/34126-0.webp",
+              "workCount": 339,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 339本",
+                  "value": 339
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 29,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "辻樱",
+              "native": "辻さくら",
+              "romaji": "Sakura Tsuji",
+              "canonicalKey": "辻さくら",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/33693/475c611093a480a6e59910d3/33693-0.webp",
+              "workCount": 335,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 335本",
+                  "value": 335
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 30,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "乃木萤",
+              "native": "乃木蛍",
+              "romaji": "Hotaru Nogi",
+              "canonicalKey": "乃木蛍",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/6610/6610-0.webp",
+              "workCount": 334,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 334本",
+                  "value": 334
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 31,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "水卜樱",
+              "native": "水卜さくら",
+              "romaji": "Sakura Miura",
+              "canonicalKey": "水卜さくら",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/8274/8274-0.webp",
+              "workCount": 309,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 309本",
+                  "value": 309
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 32,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "美波もも",
+              "native": "美波もも",
+              "romaji": "",
+              "canonicalKey": "美波もも",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34315/5594880b61a8e37af76fe16f/34315-0.webp",
+              "workCount": 309,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 309本",
+                  "value": 309
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 33,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "五日市芽依",
+              "native": "五日市芽依",
+              "romaji": "Mei Itsukaichi",
+              "canonicalKey": "五日市芽依",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/35823/35823-0.webp",
+              "workCount": 305,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 305本",
+                  "value": 305
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 34,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "鹫尾芽衣",
+              "native": "鷲尾めい",
+              "romaji": "Mei Washio",
+              "canonicalKey": "鷲尾めい",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32740/32740-0.webp",
+              "workCount": 297,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 297本",
+                  "value": 297
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 35,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "花柳杏奈",
+              "native": "花柳杏奈",
+              "romaji": "Anna Hanayagi",
+              "canonicalKey": "花柳杏奈",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34712/34712-0.webp",
+              "workCount": 297,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 297本",
+                  "value": 297
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 36,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "春阳摩卡",
+              "native": "春陽モカ",
+              "romaji": "Moka Haruhi",
+              "canonicalKey": "春陽モカ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/36614/36614-0.webp",
+              "workCount": 292,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 292本",
+                  "value": 292
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 37,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "天野美优",
+              "native": "天野美優",
+              "romaji": "Miyu Amano",
+              "canonicalKey": "天野美優",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/844/844-0.webp",
+              "workCount": 292,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 292本",
+                  "value": 292
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 38,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "夏希真论",
+              "native": "夏希まろん",
+              "romaji": "Maron Natsuki",
+              "canonicalKey": "夏希まろん",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/6257/6257-0.webp",
+              "workCount": 283,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Gカップ",
+                  "value": "G"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 283本",
+                  "value": 283
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 39,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "桐谷茉莉",
+              "native": "桐谷まつり",
+              "romaji": "Matsuri Kiriya",
+              "canonicalKey": "桐谷まつり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/3183/be410ff39d3ecdf96b0e0994/3183-0.webp",
+              "workCount": 276,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 276本",
+                  "value": 276
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 40,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "星乃夏月",
+              "native": "星乃夏月",
+              "romaji": "Natsuki Hoshino",
+              "canonicalKey": "星乃夏月",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/35158/35158-0.webp",
+              "workCount": 272,
+              "badges": [
+                {
+                  "type": "workCount",
+                  "label": "出演数 272本",
+                  "value": 272
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 41,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "九井砂绪",
+              "native": "九井スナオ",
+              "romaji": "Sunao Kunoi",
+              "canonicalKey": "九井スナオ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/36060/36060-0.webp",
+              "workCount": 270,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 270本",
+                  "value": 270
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 42,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "三田樱",
+              "native": "三田サクラ",
+              "romaji": "Sakura Mita",
+              "canonicalKey": "三田サクラ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34432/34432-0.webp",
+              "workCount": 266,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 266本",
+                  "value": 266
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 43,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "佐倉ねね",
+              "native": "佐倉ねね",
+              "romaji": "",
+              "canonicalKey": "佐倉ねね",
+              "matchedDict": false,
+              "avatarUrl": "https://www.av-league.com/image/act/4141/4141-0.webp",
+              "workCount": 264,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 264本",
+                  "value": 264
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 44,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "初爱音音",
+              "native": "初愛ねんね",
+              "romaji": "Nenne Hatsuai",
+              "canonicalKey": "初愛ねんね",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/33338/33338-0.webp",
+              "workCount": 255,
+              "badges": [
+                {
+                  "type": "workCount",
+                  "label": "出演数 255本",
+                  "value": 255
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 45,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "梓光",
+              "native": "梓ヒカリ",
+              "romaji": "Hikari Azusa",
+              "canonicalKey": "梓ヒカリ",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/32529/32529-0.webp",
+              "workCount": 251,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 251本",
+                  "value": 251
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 46,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "黑川沙里奈",
+              "native": "黒川さりな",
+              "romaji": "Sarina Kurokawa",
+              "canonicalKey": "黒川さりな",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/3375/3375-0.webp",
+              "workCount": 249,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Hカップ",
+                  "value": "H"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 249本",
+                  "value": 249
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 47,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "神坂朋子",
+              "native": "神坂朋子",
+              "romaji": "Tomoko Kamisaka",
+              "canonicalKey": "神坂朋子",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/32855/6d18c592ae1fae23a9ff575a/32855-0.webp",
+              "workCount": 246,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Iカップ",
+                  "value": "I"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 246本",
+                  "value": 246
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 48,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "逢月日葵",
+              "native": "逢月ひまり",
+              "romaji": "Himari Aizuki",
+              "canonicalKey": "逢月ひまり",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act/34972/34972-0.webp",
+              "workCount": 236,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Fカップ",
+                  "value": "F"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 236本",
+                  "value": 236
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 49,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "堀北实来",
+              "native": "堀北実来",
+              "romaji": "Miku Horikita",
+              "canonicalKey": "堀北実来",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/35050/fd38bfe75ce0c3ddc2862e9b/35050-0.webp",
+              "workCount": 233,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 233本",
+                  "value": 233
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            },
+            {
+              "rank": 50,
+              "rankDelta": 0,
+              "isNew": false,
+              "zh": "希咲爱丽丝",
+              "native": "希咲アリス",
+              "romaji": "Alice Kisaki",
+              "canonicalKey": "希咲アリス",
+              "matchedDict": true,
+              "avatarUrl": "https://www.av-league.com/image/act_quality/34006/3c83ad870aa2affe3e75f748/34006-0.webp",
+              "workCount": 232,
+              "badges": [
+                {
+                  "type": "cup",
+                  "label": "Jカップ",
+                  "value": "J"
+                },
+                {
+                  "type": "workCount",
+                  "label": "出演数 232本",
+                  "value": 232
+                },
+                {
+                  "type": "tag",
+                  "label": "乳交",
+                  "value": "paizuri"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
