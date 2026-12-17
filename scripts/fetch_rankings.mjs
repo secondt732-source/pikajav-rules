@@ -59,9 +59,18 @@ const TAG_LIMIT = 50;
 const AVLEAGUE_CONCURRENCY = 10;
 
 const TAG_DEFS = [
-  { id: 'boobs', label: '巨乳', tagLabel: '巨乳' },
-  { id: 'hips', label: '巨尻', tagLabel: '巨尻' },
-  { id: 'paizuri', label: '乳交', tagLabel: 'パイズリ' },
+  { id: 'boobs', label: '巨乳', tagLabel: '巨乳', ctagId: '27' },
+  { id: 'slender', label: '纤细', tagLabel: 'スレンダー', ctagId: '32' },
+  { id: 'hips', label: '巨尻', tagLabel: '巨尻', ctagId: '28' },
+  { id: 'legs', label: '美脚', tagLabel: '美脚', ctagId: '5' },
+  { id: 'petite', label: '娇小', tagLabel: '小柄', ctagId: '34' },
+  { id: 'bishojo', label: '美少女', tagLabel: '美少女', ctagId: '19' },
+  { id: 'milf', label: '人妻熟女', tagLabel: '人妻系', ctagId: '103' },
+  { id: 'gyaru', label: '辣妹', tagLabel: 'ギャル', ctagId: '21' },
+  { id: 'shorthair', label: '短发', tagLabel: 'ショートカット', ctagId: '13' },
+  { id: 'chijo', label: '痴女', tagLabel: '痴女', ctagId: '132' },
+  { id: 'paizuri', label: '乳交', tagLabel: 'パイズリ', ctagId: '40' },
+  { id: 'squirt', label: '敏感潮吹', tagLabel: '敏感体質', ctagId: '4' },
 ];
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -338,22 +347,8 @@ async function fetchFanzaActressRanking({ limit, filter }) {
 // ---------------------------------------------------------------------------
 
 async function resolveAvLeagueTagIds() {
-  const html = await fetchText(AVLEAGUE_TAGLIST_URL, { timeoutMs: 30000, retries: 5 });
-  const found = new Map();
-  const re = /<a[^>]*href="([^"]*\/actress-list\/ctag\/(\d+)_all_default_1\.html)"[^>]*>([\s\S]*?)<\/a>/gi;
-  let m;
-  while ((m = re.exec(html)) !== null) {
-    const label = stripTags(m[3]);
-    if (label && !found.has(label)) found.set(label, m[2]);
-  }
   const result = {};
-  for (const def of TAG_DEFS) {
-    const tagId = found.get(def.tagLabel) ?? found.get(def.label);
-    if (!tagId) {
-      throw new Error(`AV League 标签页中找不到特征标签：${def.label}（${def.tagLabel}）`);
-    }
-    result[def.id] = tagId;
-  }
+  for (const def of TAG_DEFS) result[def.id] = def.ctagId;
   return result;
 }
 
@@ -402,12 +397,31 @@ function parseTagPageActresses(html, pageIndex) {
 
 function parseActressProfile(html) {
   const worksMatch = html.match(/<th scope="row">出演数<\/th><td>\s*(\d+)本/);
+  const soloMatch = html.match(/<th scope="row">単体本数<\/th><td>\s*(\d+)本/);
   const workCount = worksMatch ? Number(worksMatch[1]) : null;
+  const soloCount = soloMatch ? Number(soloMatch[1]) : null;
   const cupMatch = html.match(/B:\d+\s*[（(]([^）)]+)[）)]/);
+  const bwhMatch = html.match(/(B:\d+\s*[（(][^）)]+[）)]\s*\/\s*W:\d+\s*\/\s*H:\d+)/);
+  const heightMatch = html.match(/(\d{3})\s*cm/i);
+  const birthMatch = html.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+  const ageMatch = html.match(/[（(](\d{2})歳[）)]/);
+  const debutMatch = html.match(/デビュー[^<0-9]{0,20}(\d{4})年/);
   const ogImageMatch = html.match(/<meta property="og:image" content="([^"]+)"/i);
-  const cup = cupMatch ? decodeHtmlEntities(cupMatch[1]).trim() : '';
+  const cup = cupMatch ? decodeHtmlEntities(cupMatch[1]).replace(/カップ/g, '').trim() : '';
   const imageUrl = ogImageMatch ? decodeHtmlEntities(ogImageMatch[1]).trim() : '';
-  return { workCount, cup, imageUrl };
+  const birthday = birthMatch
+    ? `${birthMatch[1]}-${String(birthMatch[2]).padStart(2, '0')}-${String(birthMatch[3]).padStart(2, '0')}`
+    : null;
+  let age = ageMatch ? Number(ageMatch[1]) : null;
+  if (!age && birthMatch) {
+    const now = new Date();
+    age = now.getFullYear() - Number(birthMatch[1]);
+    if (now.getMonth() + 1 < Number(birthMatch[2])) age -= 1;
+  }
+  const heightCm = heightMatch ? Number(heightMatch[1]) : null;
+  const measurements = bwhMatch ? decodeHtmlEntities(bwhMatch[1]).replace(/\s+/g, ' ').trim() : null;
+  const debutYear = debutMatch ? Number(debutMatch[1]) : null;
+  return { workCount, soloCount, cup, imageUrl, age, birthday, heightCm, measurements, debutYear };
 }
 
 async function mapPool(items, concurrency, worker) {
@@ -436,34 +450,17 @@ async function fetchAvLeagueTags() {
   const tagIds = await resolveAvLeagueTagIds();
   log('标签 ID 映射:', JSON.stringify(tagIds));
 
-  // 每个标签抓取所有分页的女优卡片
   const tagMembers = new Map(); // tagId -> { id, name, ... }[]
   for (const def of TAG_DEFS) {
     const ctagId = tagIds[def.id];
     const firstUrl = `${AVLEAGUE_BASE}/actress-list/ctag/${ctagId}_all_default_1.html`;
-    const firstHtml = await fetchText(firstUrl, { timeoutMs: 30000, retries: 5 });
-    const maxPage = parseMaxTagPage(firstHtml, ctagId);
-    log(`标签 ${def.label} (ctag ${ctagId}) 共 ${maxPage} 页`);
-    const pageHtmls = new Array(maxPage);
-    pageHtmls[0] = firstHtml;
-    if (maxPage > 1) {
-      const pageNumbers = Array.from({ length: maxPage - 1 }, (_, i) => i + 2);
-      const fetched = await mapPool(pageNumbers, 4, async (pageNo) => {
-        const url = `${AVLEAGUE_BASE}/actress-list/ctag/${ctagId}_all_default_${pageNo}.html`;
-        return fetchText(url, { timeoutMs: 30000, retries: 5 });
-      });
-      pageNumbers.forEach((pageNo, idx) => {
-        pageHtmls[pageNo - 1] = fetched[idx];
-      });
-    }
+    const firstHtml = await fetchText(firstUrl, { timeoutMs: 25000, retries: 8 });
     const byId = new Map();
-    pageHtmls.forEach((html, idx) => {
-      for (const row of parseTagPageActresses(html, idx)) {
-        if (!byId.has(row.id)) byId.set(row.id, row);
-      }
-    });
+    for (const row of parseTagPageActresses(firstHtml, 0)) {
+      if (!byId.has(row.id)) byId.set(row.id, row);
+    }
     tagMembers.set(def.id, [...byId.values()]);
-    log(`标签 ${def.label} 抓到 ${byId.size} 位女优`);
+    log(`标签 ${def.label} (ctag ${ctagId}) 抓到人气前 ${byId.size} 位女优`);
   }
 
   // 汇总全部标签下出现过的女优，统一拉取资料页（作品数 / 罩杯 / 头像）
@@ -501,9 +498,15 @@ async function fetchAvLeagueTags() {
       const avatarUrl = (profile && profile.imageUrl) || member.imageUrl || '';
       return {
         ...member,
-        workCount,
+        workCount: workCount ?? 0,
+        soloCount: profile?.soloCount ?? null,
         cup,
         avatarUrl,
+        age: profile?.age ?? null,
+        birthday: profile?.birthday ?? null,
+        heightCm: profile?.heightCm ?? null,
+        measurements: profile?.measurements ?? null,
+        debutYear: profile?.debutYear ?? null,
       };
     });
     return {
@@ -667,15 +670,15 @@ async function main() {
     updatedAt,
     subBoards: [],
   };
+  const profilesMap = {};
   for (const { def, ctagId, members } of avTags) {
     const prevSub =
       previous?.boards.get('tags')?.subBoards?.get(def.id) ?? null;
     const sorted = members
-      .filter((m) => typeof m.workCount === 'number' && Number.isFinite(m.workCount) && m.workCount >= 0)
+      .slice()
       .sort((a, b) => {
-        if (b.workCount !== a.workCount) return b.workCount - a.workCount;
         if (a.popularityOrder !== b.popularityOrder) return a.popularityOrder - b.popularityOrder;
-        return a.id.localeCompare(b.id);
+        return (b.votes || 0) - (a.votes || 0);
       })
       .slice(0, TAG_LIMIT);
 
@@ -683,30 +686,35 @@ async function main() {
       const rank = idx + 1;
       const actor = resolveActor(member.name, dictionary);
       const badges = [];
-      if (member.cup) {
-        badges.push({
-          type: 'cup',
-          label: `${member.cup}カップ`,
-          value: member.cup,
-        });
+      if (member.cup) badges.push(`${member.cup}罩杯`);
+      if (member.age && member.age >= 18 && member.age <= 75) badges.push(`${member.age}岁`);
+      if (member.heightCm && member.heightCm >= 130 && member.heightCm <= 200) badges.push(`${member.heightCm}cm`);
+      if (member.workCount > 0) badges.push(`${member.workCount}部`);
+      if (!profilesMap[actor.canonicalKey]) {
+        profilesMap[actor.canonicalKey] = {
+          zh: actor.zh,
+          native: actor.native,
+          romaji: actor.romaji || null,
+          avatarUrl: member.avatarUrl || '',
+          age: member.age ?? null,
+          birthday: member.birthday ?? null,
+          heightCm: member.heightCm ?? null,
+          measurements: member.measurements ?? null,
+          cup: member.cup || null,
+          debutYear: member.debutYear ?? null,
+          soloCount: member.soloCount ?? null,
+          totalCount: member.workCount > 0 ? member.workCount : null,
+          ratingScore: null,
+          votes: member.votes > 0 ? member.votes : null,
+        };
       }
-      badges.push({
-        type: 'workCount',
-        label: `出演数 ${member.workCount}本`,
-        value: member.workCount,
-      });
-      badges.push({
-        type: 'tag',
-        label: def.label,
-        value: def.id,
-      });
       const base = {
         rank,
         rankDelta: 0,
         isNew: false,
         ...actor,
         avatarUrl: member.avatarUrl || '',
-        workCount: member.workCount,
+        workCount: member.workCount || 0,
         badges,
       };
       const item = applyDelta(base, prevSub, hasHistory);
@@ -714,7 +722,7 @@ async function main() {
         board: 'tags',
         subBoard: def.id,
         rank,
-        workCount: member.workCount,
+        workCount: member.workCount || 0,
       });
       return item;
     });
@@ -759,6 +767,32 @@ async function main() {
   const size = await writeJsonAtomic(rankingsFile, rankings);
   const finalJson = await readFile(rankingsFile);
   const sha256 = createHash('sha256').update(finalJson).digest('hex');
+
+  const profilesFile = path.join(ROOT_DIR, 'actress_profiles.json');
+  const profilesPayload = {
+    version: 1,
+    updatedAt,
+    count: Object.keys(profilesMap).length,
+    profiles: profilesMap,
+  };
+  const profilesSize = await writeJsonAtomic(profilesFile, profilesPayload);
+  const profilesJson = await readFile(profilesFile);
+  const profilesSha256 = createHash('sha256').update(profilesJson).digest('hex');
+
+  const manifestFile = path.join(ROOT_DIR, 'manifest.json');
+  const manifest = JSON.parse(await readFile(manifestFile, 'utf8'));
+  manifest.version = Math.max(Number(manifest.version || 5), 6);
+  manifest.updatedAt = updatedAt;
+  manifest.rankings = {
+    url: 'https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/rankings.json',
+    sha256,
+  };
+  manifest.profiles = {
+    url: 'https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/actress_profiles.json',
+    sha256: profilesSha256,
+  };
+  await writeJsonAtomic(manifestFile, manifest);
+  log(`已写入 ${profilesFile} (${profilesSize} bytes, ${Object.keys(profilesMap).length} 人) 并更新 manifest.json v${manifest.version}`);
 
   // 未命中词典汇总
   const unmatchedEntries = [...unmatchedMap.values()]
