@@ -453,7 +453,7 @@ async function main() {
   await writeFile(path.join(ROOT_DIR, 'actress_profiles.json'), profilesText, 'utf8');
   await writeFile(path.join(ROOT_DIR, 'rankings.json'), rankingsText, 'utf8');
 
-  manifestJson.version = 8;
+  manifestJson.version = 9;
   manifestJson.updatedAt = today;
   manifestJson.profiles.sha256 = sha256(profilesText);
   manifestJson.rankings.sha256 = sha256(rankingsText);
