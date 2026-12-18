@@ -11,10 +11,10 @@
   },
   "rankings": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/rankings.json",
-    "sha256": "b1d33e2b2b4b228e2979e9dc99a67c3fe57c31463be561c82f14d7ccd7f4d9cf"
+    "sha256": "5a2220e3b8601ca8f9fd9ffc5f8111da931ab3ff43f44c4023883b6e4e1bd022"
   },
   "profiles": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/actress_profiles.json",
-    "sha256": "1ceba31e674d1f1cbc87dce28d5fd33449b81c612743838c7e1123ec55aa607d"
+    "sha256": "78d4320bd3edc14b3a2683c02f4fb1a0a5f21f51ead2e7c283f862caac973d6e"
   }
 }
