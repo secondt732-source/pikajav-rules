@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-18T15:34:04Z",
+  "version": 18,
+  "updatedAt": "2026-12-19T09:40:04Z",
   "keywords": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/keywords_zh_map.json",
     "sha256": "3ff983cdb64d4847ad087f52774f793d3c4d216b0a418966b03bd3e248790015"
@@ -16,5 +16,9 @@
   "profiles": {
     "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/actress_profiles.json",
     "sha256": "799f387543ea125455569b7adec99b349237544359bff2420664baad53b58efe"
+  },
+  "domains": {
+    "url": "https://raw.githubusercontent.com/secondt732-source/pikajav-rules/main/domains.json",
+    "sha256": "657303ae1385fc2c3b859c7790c0325247f777c174cfcb2a06b010357334ecd6"
   }
 }

@@ -1,0 +1,29 @@
+{
+  "note": "备用域名清单（多域名 + 探活）。客户端尚未接入此清单（未验收）：当前客户端实际域名以各插件内 domains 字段为准，本清单为热更新接入前的数据准备，探活结果由 scripts/probe_domains.py 维护。",
+  "sites": {
+    "metadata-javdb": {
+      "domains": [
+        "javdb.com",
+        "javdb586.com"
+      ],
+      "name": "JavDB",
+      "primary": "javdb.com",
+      "probe": [
+        {
+          "domain": "javdb.com",
+          "ok": true,
+          "status": 200,
+          "checkedAt": "2026-12-19T09:39:37Z"
+        },
+        {
+          "domain": "javdb586.com",
+          "ok": true,
+          "status": 200,
+          "checkedAt": "2026-12-19T09:39:37Z"
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-19T09:39:37Z",
+  "version": 1
+}
