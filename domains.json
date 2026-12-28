@@ -1,29 +1,156 @@
 {
-  "note": "备用域名清单（多域名 + 探活）。客户端尚未接入此清单（未验收）：当前客户端实际域名以各插件内 domains 字段为准，本清单为热更新接入前的数据准备，探活结果由 scripts/probe_domains.py 维护。",
+  "note": "备用域名清单（多域名 + 探活，向后兼容 v1 schema）。仅收录有明确来源且完成实测探测的域名；HTTP 4xx/Cloudflare 质询统一记为 ok=false，年龄门首页标 ageGate=true。客户端自动故障转移接线由 PikaJAV 客户端侧单独推进，探活默认只读，详见 scripts/probe_domains.py。",
   "sites": {
     "metadata-javdb": {
       "domains": [
         "javdb.com",
-        "javdb586.com"
+        "javdb586.com",
+        "javdb584.com",
+        "javdb585.com"
       ],
       "name": "JavDB",
+      "note": "javdb584.com / javdb585.com 取自 javdb.com 官方首页公告，javdb586.com 取自页面 data-domain；均返回 TLS 有效的年龄门首页。",
       "primary": "javdb.com",
       "probe": [
         {
           "domain": "javdb.com",
           "ok": true,
           "status": 200,
-          "checkedAt": "2026-12-19T09:39:37Z"
+          "ageGate": true,
+          "checkedAt": "2026-12-28T01:45:39Z"
         },
         {
           "domain": "javdb586.com",
           "ok": true,
           "status": 200,
-          "checkedAt": "2026-12-19T09:39:37Z"
+          "ageGate": true,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        },
+        {
+          "domain": "javdb584.com",
+          "ok": true,
+          "status": 200,
+          "ageGate": true,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        },
+        {
+          "domain": "javdb585.com",
+          "ok": true,
+          "status": 200,
+          "ageGate": true,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "metadata-javbus": {
+      "domains": [
+        "javbus.com"
+      ],
+      "name": "JavBus",
+      "note": "javbus.com 301 跳转 www.javbus.com 后停在年龄验证页；导航栏 javbus.org 为欧美站且实测 404，未收录为备用域。",
+      "primary": "javbus.com",
+      "probe": [
+        {
+          "domain": "javbus.com",
+          "ok": true,
+          "status": 200,
+          "ageGate": true,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "catalog-javmenu": {
+      "domains": [
+        "javmenu.com"
+      ],
+      "name": "JavMenu",
+      "note": "暂无已核实的官方备用域名。",
+      "primary": "javmenu.com",
+      "probe": [
+        {
+          "domain": "javmenu.com",
+          "ok": true,
+          "status": 200,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "av123": {
+      "domains": [
+        "123av.com"
+      ],
+      "name": "123AV",
+      "note": "仅收录当前完整可用主站；njav.tv / javgo.to 实测为迁移提示页（无视频列表），njavtv.com 受 CF 质询拦住，icdn.123av.me 为图床，均未收录。",
+      "primary": "123av.com",
+      "probe": [
+        {
+          "domain": "123av.com",
+          "ok": true,
+          "status": 200,
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "missav": {
+      "domains": [
+        "missav.ai",
+        "missav.ws"
+      ],
+      "name": "MissAV",
+      "note": "missav.ws 为公开记录的常用备用域；两域名均通过 DNS/TLS 校验，但受 Cloudflare 质询拦截（HTTP 403），过盾后内容未验证。",
+      "primary": "missav.ai",
+      "probe": [
+        {
+          "domain": "missav.ai",
+          "ok": false,
+          "status": 403,
+          "error": "cf-challenge",
+          "checkedAt": "2026-12-28T01:45:39Z"
+        },
+        {
+          "domain": "missav.ws",
+          "ok": false,
+          "status": 403,
+          "error": "cf-challenge",
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "jable": {
+      "domains": [
+        "jable.tv"
+      ],
+      "name": "JableTV",
+      "note": "主站受 Cloudflare 质询拦截（HTTP 403），过盾后内容未验证；暂无已核实的官方备用域名。",
+      "primary": "jable.tv",
+      "probe": [
+        {
+          "domain": "jable.tv",
+          "ok": false,
+          "status": 403,
+          "error": "cf-challenge",
+          "checkedAt": "2026-12-28T01:45:39Z"
+        }
+      ]
+    },
+    "supjav": {
+      "domains": [
+        "supjav.com"
+      ],
+      "name": "SupJav",
+      "note": "主站受 Cloudflare 质询拦截（HTTP 403），过盾后内容未验证；暂无已核实的官方备用域名。",
+      "primary": "supjav.com",
+      "probe": [
+        {
+          "domain": "supjav.com",
+          "ok": false,
+          "status": 403,
+          "error": "cf-challenge",
+          "checkedAt": "2026-12-28T01:45:39Z"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-19T09:39:37Z",
+  "updatedAt": "2026-12-28T01:45:39Z",
   "version": 1
 }
