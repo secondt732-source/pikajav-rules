@@ -28,11 +28,13 @@ import process from 'node:process';
 const SCRIPT_FILE = fileURLToPath(import.meta.url);
 const SCRIPT_DIR = path.dirname(SCRIPT_FILE);
 const ROOT_DIR = path.resolve(SCRIPT_DIR, '..');
+const DEFAULT_CACHE_DIR = path.join(ROOT_DIR, '产物', 'cache');
+const IS_MAIN = Boolean(process.argv[1]) && path.resolve(process.argv[1]) === SCRIPT_FILE;
 
 // Node 24 的原生 fetch 默认不读取代理环境变量，需要 NODE_USE_ENV_PROXY=1。
 // 用内置 child_process 重新执行自身，避免引入任何第三方代理库。
 const proxyUrl = process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy;
-if (proxyUrl && process.env.NODE_USE_ENV_PROXY !== '1' && process.env.PIKAJAV_PROXY_REEXEC !== '1') {
+if (IS_MAIN && proxyUrl && process.env.NODE_USE_ENV_PROXY !== '1' && process.env.PIKAJAV_PROXY_REEXEC !== '1') {
   const child = spawnSync(process.execPath, [SCRIPT_FILE, ...process.argv.slice(2)], {
     stdio: 'inherit',
     env: {
@@ -144,11 +146,112 @@ async function fetchJson(url, options) {
 // 词典加载与身份归一匹配
 // ---------------------------------------------------------------------------
 
-function normalizeKey(value) {
+export function extractCupFromBadges(badges) {
+  if (!Array.isArray(badges)) return '';
+  for (const b of badges) {
+    if (typeof b === 'string') {
+      const m = b.trim().match(/^(.+?)\s*罩杯$/);
+      if (m && m[1].trim()) return m[1].trim();
+    } else if (b && typeof b === 'object' && b.type === 'cup' && b.value != null) {
+      return String(b.value);
+    }
+  }
+  return '';
+}
+
+export function normalizeKey(value) {
   return String(value ?? '')
     .normalize('NFKC')
     .toLowerCase()
     .replace(/\s+/g, '');
+}
+
+export function hasReusableStaticProfile(profile) {
+  if (!profile || typeof profile !== 'object') return false;
+  const hasAge = typeof profile.age === 'number' && Number.isFinite(profile.age);
+  const hasHeight = typeof profile.heightCm === 'number' && Number.isFinite(profile.heightCm);
+  const hasCup = typeof profile.cup === 'string' && profile.cup.trim().length > 0;
+  const hasAvatar = typeof profile.avatarUrl === 'string' && profile.avatarUrl.startsWith('https://');
+  return hasAge && hasHeight && hasCup && hasAvatar;
+}
+
+export function toReusableProfile(existing) {
+  return {
+    workCount: typeof existing.totalCount === 'number' && Number.isFinite(existing.totalCount) ? existing.totalCount : null,
+    soloCount: typeof existing.soloCount === 'number' && Number.isFinite(existing.soloCount) ? existing.soloCount : null,
+    cup: typeof existing.cup === 'string' ? existing.cup.trim() : '',
+    imageUrl: typeof existing.avatarUrl === 'string' ? existing.avatarUrl.trim() : '',
+    age: typeof existing.age === 'number' && Number.isFinite(existing.age) ? existing.age : null,
+    birthday: existing.birthday ?? null,
+    heightCm: typeof existing.heightCm === 'number' && Number.isFinite(existing.heightCm) ? existing.heightCm : null,
+    measurements: existing.measurements ?? null,
+    debutYear: typeof existing.debutYear === 'number' && Number.isFinite(existing.debutYear) ? existing.debutYear : null,
+  };
+}
+
+async function loadExistingProfiles(file = path.join(ROOT_DIR, 'actress_profiles.json')) {
+  const byKey = new Map();
+  try {
+    await access(file, fsConstants.R_OK);
+    const data = JSON.parse(await readFile(file, 'utf8'));
+    const profiles = data?.profiles || {};
+    for (const [k, prof] of Object.entries(profiles)) {
+      if (!prof || typeof prof !== 'object') continue;
+      for (const candidate of [k, prof.native, prof.zh]) {
+        const nk = normalizeKey(candidate);
+        if (nk && !byKey.has(nk)) byKey.set(nk, prof);
+      }
+    }
+  } catch {
+    // 无本地档案或解析失败时按空处理，回退联网抓取
+  }
+  return byKey;
+}
+
+function getTodayCachePath(updatedAt, cacheDir = DEFAULT_CACHE_DIR) {
+  return path.join(cacheDir, `avleague_roster_${updatedAt}.json`);
+}
+
+async function loadTodaySharedCache(updatedAt, cacheDir = DEFAULT_CACHE_DIR) {
+  try {
+    const raw = await readFile(getTodayCachePath(updatedAt, cacheDir), 'utf8');
+    const data = JSON.parse(raw);
+    if (data?.updatedAt === updatedAt && data?.rosterById && typeof data.rosterById === 'object') {
+      return data;
+    }
+  } catch {
+    // ignore missing or malformed cache
+  }
+  return null;
+}
+
+async function saveTodaySharedCache(updatedAt, rosterEntries, tagMembersObj, cacheDir = DEFAULT_CACHE_DIR) {
+  const cachePath = getTodayCachePath(updatedAt, cacheDir);
+  try {
+    await mkdir(cacheDir, { recursive: true });
+    const existing = (await loadTodaySharedCache(updatedAt, cacheDir)) || {};
+    const mergedRoster = { ...(existing.rosterById || {}) };
+    for (const [id, entry] of Object.entries(rosterEntries)) {
+      const prev = mergedRoster[id] || {};
+      mergedRoster[id] = {
+        id,
+        name: entry.name || prev.name || '',
+        ogImage: entry.ogImage || prev.ogImage || null,
+        detailLoaded: Boolean(entry.detailLoaded || prev.detailLoaded),
+        profile: entry.profile || prev.profile || null,
+      };
+    }
+    const payload = {
+      version: 1,
+      updatedAt,
+      all30Scanned: Boolean(existing.all30Scanned),
+      rosterById: mergedRoster,
+      tagMembers: tagMembersObj || existing.tagMembers || null,
+    };
+    await writeJsonAtomic(cachePath, payload);
+  } catch (err) {
+    log(`警告：写入轻量缓存失败（不影响主流程）: ${err.message}`);
+  }
 }
 
 async function loadDictionary() {
@@ -346,31 +449,6 @@ async function fetchFanzaActressRanking({ limit, filter }) {
 // AV League 特征标签榜
 // ---------------------------------------------------------------------------
 
-async function resolveAvLeagueTagIds() {
-  const result = {};
-  for (const def of TAG_DEFS) result[def.id] = def.ctagId;
-  return result;
-}
-
-function parseMaxTagPage(html, ctagId) {
-  let max = 1;
-  const re = new RegExp(`/actress-list/ctag/${ctagId}_all_default_(\\d+)\\.html`, 'g');
-  let m;
-  while ((m = re.exec(html)) !== null) {
-    const n = Number(m[1]);
-    if (Number.isFinite(n) && n > max) max = n;
-  }
-  // 同时读取标题中的总人数做兜底（每页 60 人）
-  const totalMatch = html.match(/人気ランキング（(\d+)人）/);
-  if (totalMatch) {
-    const total = Number(totalMatch[1]);
-    if (Number.isFinite(total) && total > 0) {
-      max = Math.max(max, Math.ceil(total / 60));
-    }
-  }
-  return max;
-}
-
 function parseTagPageActresses(html, pageIndex) {
   const out = [];
   const chunks = html.split('<div class="l-box">').slice(1);
@@ -445,53 +523,114 @@ async function mapPool(items, concurrency, worker) {
   return results;
 }
 
-async function fetchAvLeagueTags() {
+export async function fetchAvLeagueTags({
+  dictionary,
+  existingProfiles = new Map(),
+  updatedAt = todayDate(),
+  cacheDir = DEFAULT_CACHE_DIR,
+  forceRefresh = false,
+  fetchTextFn = fetchText,
+} = {}) {
   log('读取 AV League 标签目录...');
-  const tagIds = await resolveAvLeagueTagIds();
+  const tagIds = Object.fromEntries(TAG_DEFS.map((def) => [def.id, def.ctagId]));
   log('标签 ID 映射:', JSON.stringify(tagIds));
 
+  const sharedCache = !forceRefresh ? await loadTodaySharedCache(updatedAt, cacheDir) : null;
+  const cachedTagMembers = sharedCache?.tagMembers;
   const tagMembers = new Map(); // tagId -> { id, name, ... }[]
-  const tagPages = await mapPool(TAG_DEFS, AVLEAGUE_CONCURRENCY, async (def) => {
-    const ctagId = tagIds[def.id];
-    const firstUrl = `${AVLEAGUE_BASE}/actress-list/ctag/${ctagId}_all_default_1.html`;
-    const firstHtml = await fetchText(firstUrl, { timeoutMs: 25000, retries: 8 });
-    const byId = new Map();
-    for (const row of parseTagPageActresses(firstHtml, 0)) {
-      if (!byId.has(row.id)) byId.set(row.id, row);
+
+  if (cachedTagMembers && TAG_DEFS.every((def) => Array.isArray(cachedTagMembers[def.id]))) {
+    for (const def of TAG_DEFS) {
+      tagMembers.set(def.id, cachedTagMembers[def.id]);
     }
-    return { def, ctagId, members: [...byId.values()] };
-  });
-  for (const { def, ctagId, members } of tagPages) {
-    tagMembers.set(def.id, members);
-    log(`标签 ${def.label} (ctag ${ctagId}) 抓到人气前 ${members.length} 位女优`);
+    log(`命中当天标签目录缓存 (${updatedAt})，跳过 ${TAG_DEFS.length} 个标签页抓取`);
+  } else {
+    const tagPages = await mapPool(TAG_DEFS, AVLEAGUE_CONCURRENCY, async (def) => {
+      const ctagId = tagIds[def.id];
+      const firstUrl = `${AVLEAGUE_BASE}/actress-list/ctag/${ctagId}_all_default_1.html`;
+      const firstHtml = await fetchTextFn(firstUrl, { timeoutMs: 25000, retries: 8 });
+      const byId = new Map();
+      for (const row of parseTagPageActresses(firstHtml, 0)) {
+        if (!byId.has(row.id)) byId.set(row.id, row);
+      }
+      return { def, ctagId, members: [...byId.values()] };
+    });
+    for (const { def, ctagId, members } of tagPages) {
+      tagMembers.set(def.id, members);
+      log(`标签 ${def.label} (ctag ${ctagId}) 抓到人气前 ${members.length} 位女优`);
+    }
   }
 
-  // 汇总全部标签下出现过的女优，统一拉取资料页（作品数 / 罩杯 / 头像）
+  // 汇总全部标签下出现过的女优；优先复用本地已有完整档案与当天缓存，仅缺档/新上榜抓取详情页
   const uniqueMembers = new Map();
   for (const def of TAG_DEFS) {
     for (const member of tagMembers.get(def.id)) {
       if (!uniqueMembers.has(member.id)) uniqueMembers.set(member.id, member);
     }
   }
-  const allIds = [...uniqueMembers.keys()];
-  log(`需要拉取 ${allIds.length} 位女优的 AV League 资料页...`);
+
+  const profiles = new Map();
+  const idsToFetch = [];
+  let reusedFromProfiles = 0;
+  let reusedFromCache = 0;
+  const cachedRoster = sharedCache?.rosterById || {};
+
+  for (const [id, member] of uniqueMembers.entries()) {
+    if (!forceRefresh) {
+      const actor = dictionary ? resolveActor(member.name, dictionary) : { canonicalKey: normalizeKey(member.name) };
+      const existing =
+        existingProfiles.get(actor.canonicalKey) ||
+        existingProfiles.get(normalizeKey(member.name));
+      if (hasReusableStaticProfile(existing)) {
+        profiles.set(id, toReusableProfile(existing));
+        reusedFromProfiles += 1;
+        continue;
+      }
+      const cachedRow = cachedRoster[id];
+      if (cachedRow?.detailLoaded && cachedRow?.profile) {
+        profiles.set(id, cachedRow.profile);
+        reusedFromCache += 1;
+        continue;
+      }
+    }
+    idsToFetch.push(id);
+  }
+
+  log(
+    `AV League 资料页复用: 本地档案 ${reusedFromProfiles}，当天缓存 ${reusedFromCache}，待抓取 ${idsToFetch.length}/${uniqueMembers.size}`,
+  );
 
   let failedProfiles = 0;
-  const profileResults = await mapPool(allIds, AVLEAGUE_CONCURRENCY, async (id) => {
-    try {
-      const html = await fetchText(`${AVLEAGUE_BASE}/actress/${id}.html`, { timeoutMs: 25000, retries: 5 });
-      return parseActressProfile(html);
-    } catch (err) {
-      failedProfiles += 1;
-      log(`资料页抓取失败 actress/${id}.html: ${err.message}`);
-      return null;
-    }
-  });
-  const profiles = new Map();
-  allIds.forEach((id, idx) => {
-    if (profileResults[idx]) profiles.set(id, profileResults[idx]);
-  });
-  log(`AV League 资料页完成: 成功 ${profiles.size}，失败 ${failedProfiles}`);
+  if (idsToFetch.length > 0) {
+    const profileResults = await mapPool(idsToFetch, AVLEAGUE_CONCURRENCY, async (id) => {
+      try {
+        const html = await fetchTextFn(`${AVLEAGUE_BASE}/actress/${id}.html`, { timeoutMs: 25000, retries: 5 });
+        return parseActressProfile(html);
+      } catch (err) {
+        failedProfiles += 1;
+        log(`资料页抓取失败 actress/${id}.html: ${err.message}`);
+        return null;
+      }
+    });
+    idsToFetch.forEach((id, idx) => {
+      if (profileResults[idx]) profiles.set(id, profileResults[idx]);
+    });
+  }
+  log(`AV League 资料页完成: 合计可用 ${profiles.size}，本次新抓失败 ${failedProfiles}`);
+
+  // 落盘轻量本地缓存（位于 产物/cache/，不入 Git）供同日后续脚本复用
+  const rosterEntries = {};
+  for (const [id, member] of uniqueMembers.entries()) {
+    const prof = profiles.get(id) || null;
+    rosterEntries[id] = {
+      id,
+      name: member.name,
+      ogImage: prof?.imageUrl || member.imageUrl || null,
+      detailLoaded: Boolean(prof),
+      profile: prof,
+    };
+  }
+  await saveTodaySharedCache(updatedAt, rosterEntries, Object.fromEntries(tagMembers.entries()), cacheDir);
 
   return TAG_DEFS.map((def) => {
     const members = tagMembers.get(def.id).map((member) => {
@@ -591,10 +730,14 @@ async function writeJsonAtomic(file, data) {
 async function main() {
   const updatedAt = todayDate();
   const period = updatedAt.slice(0, 7);
+  const forceRefresh = process.argv.includes('--refresh-profiles');
 
   log('加载本地词典 actress_zh_map.json...');
   const dictionary = await loadDictionary();
   log(`词典条目 ${dictionary.entries.length}，归一索引 ${dictionary.index.size}`);
+
+  const existingProfiles = await loadExistingProfiles();
+  log(`已加载本地档案复用索引 ${existingProfiles.size} 键`);
 
   const previous = await loadPreviousRankings();
   const hasHistory = Boolean(previous);
@@ -669,7 +812,12 @@ async function main() {
   log(`rookie 抓取 ${rookieItems.length} 条，来源 updatedAt=${rookieRaw.updatedAt ?? 'unknown'}`);
 
   // 3) AV League 特征标签榜
-  const avTags = await fetchAvLeagueTags();
+  const avTags = await fetchAvLeagueTags({
+    dictionary,
+    existingProfiles,
+    updatedAt,
+    forceRefresh,
+  });
   const tagsBoard = {
     id: 'tags',
     label: '特征标签榜',
@@ -859,7 +1007,7 @@ async function main() {
               zh: i.zh,
               native: i.native,
               workCount: i.workCount,
-              cup: i.badges.find((b) => b && b.type === 'cup')?.value ?? '',
+              cup: extractCupFromBadges(i.badges),
             })),
           },
         ]),
@@ -873,7 +1021,9 @@ async function main() {
   log(`已写入 ${unmatchedFile}`);
 }
 
-main().catch((err) => {
-  console.error('[fetch_rankings] 失败:', err?.stack || err);
-  process.exit(1);
-});
+if (IS_MAIN) {
+  main().catch((err) => {
+    console.error('[fetch_rankings] 失败:', err?.stack || err);
+    process.exit(1);
+  });
+}

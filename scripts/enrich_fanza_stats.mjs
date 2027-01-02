@@ -22,9 +22,10 @@ import { fileURLToPath } from 'node:url';
 
 const SCRIPT_FILE = fileURLToPath(import.meta.url);
 const ROOT_DIR = path.resolve(path.dirname(SCRIPT_FILE), '..');
+const IS_MAIN = Boolean(process.argv[1]) && path.resolve(process.argv[1]) === SCRIPT_FILE;
 
 const proxyUrl = process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy;
-if (proxyUrl && process.env.NODE_USE_ENV_PROXY !== '1' && process.env.PIKAJAV_PROXY_REEXEC !== '1') {
+if (IS_MAIN && proxyUrl && process.env.NODE_USE_ENV_PROXY !== '1' && process.env.PIKAJAV_PROXY_REEXEC !== '1') {
   const child = spawnSync(process.execPath, [SCRIPT_FILE, ...process.argv.slice(2)], {
     stdio: 'inherit',
     env: { ...process.env, NODE_USE_ENV_PROXY: '1', PIKAJAV_PROXY_REEXEC: '1' },
@@ -55,7 +56,28 @@ const PROCLIVITY_MONTHS = [
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const sha256 = (text) => createHash('sha256').update(text, 'utf8').digest('hex');
 
-function normalizeKey(raw) {
+const DEFAULT_MAX_AGE_DAYS = 14;
+
+export function parseCliArgs(argv = []) {
+  let incremental = false;
+  let full = false;
+  let maxAgeDays = DEFAULT_MAX_AGE_DAYS;
+  for (let i = 0; i < argv.length; i++) {
+    const arg = argv[i];
+    if (arg === '--incremental') incremental = true;
+    else if (arg === '--full') full = true;
+    else if (arg.startsWith('--max-age-days=')) {
+      const n = Number(arg.slice('--max-age-days='.length));
+      if (Number.isFinite(n) && n >= 0) maxAgeDays = n;
+    } else if (arg === '--max-age-days' && i + 1 < argv.length) {
+      const n = Number(argv[++i]);
+      if (Number.isFinite(n) && n >= 0) maxAgeDays = n;
+    }
+  }
+  return { incremental, full, maxAgeDays };
+}
+
+export function normalizeKey(raw) {
   return String(raw ?? '')
     .normalize('NFKC')
     .replace(/（[^）]*）|\([^)]*\)/g, '')
@@ -63,7 +85,40 @@ function normalizeKey(raw) {
     .toLowerCase();
 }
 
-const RETIRED_KEYS = new Set(['三上悠亜', '明日花キララ', '相沢みなみ', '高橋しょう子', '架乃ゆら', '新ありな', '楓カレン'].map(normalizeKey));
+export const RETIRED_KEYS = new Set(['三上悠亜', '明日花キララ', '相沢みなみ', '高橋しょう子', '架乃ゆら', '新ありな', '楓カレン'].map(normalizeKey));
+
+export function shouldSkipProfile(
+  key,
+  profile,
+  { incremental = false, full = false, maxAgeDays = DEFAULT_MAX_AGE_DAYS, isCharted = false, nowMs = Date.now() } = {},
+) {
+  if (full) return { skip: false, reason: null };
+  const p = profile || {};
+  const hasStats = typeof p.reviewCountTotal === 'number' && Number.isFinite(p.reviewCountTotal);
+
+  if (RETIRED_KEYS.has(key) && hasStats && p.reviewCountTotal > 0) {
+    return { skip: true, reason: 'retired' };
+  }
+  if (!incremental) {
+    return { skip: false, reason: null };
+  }
+  if (!p.fanzaActressId || !hasStats) {
+    return { skip: false, reason: null };
+  }
+  if (p.active === false && !isCharted) {
+    return { skip: true, reason: 'inactive' };
+  }
+  if (typeof p.statsUpdatedAt === 'string' && p.statsUpdatedAt.trim()) {
+    const updatedMs = Date.parse(p.statsUpdatedAt.trim());
+    if (Number.isFinite(updatedMs)) {
+      const ageDays = (nowMs - updatedMs) / 86400000;
+      if (ageDays >= -1 && ageDays < maxAgeDays) {
+        return { skip: true, reason: 'fresh' };
+      }
+    }
+  }
+  return { skip: false, reason: null };
+}
 
 function stripParens(raw) {
   return String(raw ?? '').replace(/（[^）]*）|\([^)]*\)/g, '').trim();
@@ -83,11 +138,18 @@ async function fetchWithRetry(url, opts = {}, retries = 4) {
         headers: { 'user-agent': UA, ...(opts.headers || {}) },
         signal: AbortSignal.timeout(opts.timeoutMs || 25000),
       });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      if (!res.ok) {
+        const httpErr = new Error(`HTTP ${res.status}`);
+        httpErr.status = res.status;
+        throw httpErr;
+      }
       return res;
     } catch (e) {
       err = e;
-      if (i < retries) await sleep(350 * i * i);
+      if (i < retries) {
+        const delayMs = e?.status === 429 ? 2000 * i : 350 * i * i;
+        await sleep(delayMs);
+      }
     }
   }
   throw err;
@@ -132,6 +194,8 @@ query($id: ID!, $limit: Int!, $offset: Int!) {
 
 async function main() {
   const t0 = Date.now();
+  const cli = parseCliArgs(process.argv.slice(2));
+  const today = new Date().toISOString().slice(0, 10);
   const dictJson = JSON.parse(await readFile(path.join(ROOT_DIR, 'actress_zh_map.json'), 'utf8'));
   const rankingsJson = JSON.parse(await readFile(path.join(ROOT_DIR, 'rankings.json'), 'utf8'));
   const profilesJson = JSON.parse(await readFile(path.join(ROOT_DIR, 'actress_profiles.json'), 'utf8'));
@@ -254,16 +318,22 @@ async function main() {
     }
   };
 
+  const onBoardKeys = new Set();
   for (const item of [...(hotBoard?.items || []), ...((rankingsJson.boards || []).find((b) => b.id === 'rookie')?.items || [])]) {
     ensureTarget(item.native || item.zh, item.avatarUrl || null);
+    const k = normalizeKey(item.canonicalKey || item.native || item.zh);
+    if (k) onBoardKeys.add(k);
   }
   for (const name of LEGEND_NAMES) ensureTarget(name);
 
   const keys = Object.keys(profiles);
-  console.error(`[fanza] Enriching ${keys.length} actresses with concurrency=${CONCURRENCY}...`);
+  const modeLabel = cli.full ? 'full' : cli.incremental ? `incremental(maxAgeDays=${cli.maxAgeDays})` : 'default(skip-retired)';
+  console.error(`[fanza] Enriching ${keys.length} actresses (${modeLabel}, concurrency=${CONCURRENCY})...`);
 
   let done = 0;
   let enriched = 0;
+  let skipped = 0;
+  const skipReasons = { retired: 0, inactive: 0, fresh: 0 };
   let totalReqs = 0;
 
   async function resolveFanzaId(key, p) {
@@ -314,6 +384,18 @@ async function main() {
       p.tags = [...tset];
     }
 
+    const { skip, reason } = shouldSkipProfile(key, p, {
+      incremental: cli.incremental,
+      full: cli.full,
+      maxAgeDays: cli.maxAgeDays,
+      isCharted: Boolean(cs) || onBoardKeys.has(key),
+    });
+    if (skip) {
+      skipped++;
+      if (reason && Object.hasOwn(skipReasons, reason)) skipReasons[reason]++;
+      return;
+    }
+
     const fid = await resolveFanzaId(key, p);
     if (!fid) return;
     p.fanzaActressId = fid;
@@ -349,7 +431,6 @@ async function main() {
       }
       if (!res?.pageInfo?.hasNext || items.length < PAGE_LIMIT) break;
       offset += PAGE_LIMIT;
-      await sleep(80);
     }
 
     if (allWorks > 0) {
@@ -366,6 +447,7 @@ async function main() {
       }
       // Active heuristic: charted in last 12 months OR on hot/rookie board OR has solo works in top recent page & not explicitly retired
       p.active = !RETIRED_KEYS.has(key) && (Boolean(cs) || hasRecentSolo);
+      p.statsUpdatedAt = today;
       enriched++;
     }
   }
@@ -381,7 +463,7 @@ async function main() {
       }
       done++;
       if (done % 100 === 0 || done === keys.length) {
-        console.error(`[fanza] progress ${done}/${keys.length} (enriched=${enriched}, reqs=${totalReqs}, ${Math.round((Date.now() - t0) / 1000)}s)`);
+        console.error(`[fanza] progress ${done}/${keys.length} (enriched=${enriched}, skipped=${skipped}, reqs=${totalReqs}, ${Math.round((Date.now() - t0) / 1000)}s)`);
       }
     }
   }
@@ -445,7 +527,6 @@ async function main() {
       };
     });
 
-  const today = new Date().toISOString().slice(0, 10);
   profilesJson.updatedAt = today;
   profilesJson.count = Object.keys(profiles).length;
   profilesJson.profiles = profiles;
@@ -468,17 +549,19 @@ async function main() {
   await writeFile(path.join(ROOT_DIR, 'actress_profiles.json'), profilesText, 'utf8');
   await writeFile(path.join(ROOT_DIR, 'rankings.json'), rankingsText, 'utf8');
 
-  manifestJson.version = 9;
+  manifestJson.version = Math.max(Number(manifestJson.version || 0), 9);
   manifestJson.updatedAt = today;
   manifestJson.profiles.sha256 = sha256(profilesText);
   manifestJson.rankings.sha256 = sha256(rankingsText);
   await writeFile(path.join(ROOT_DIR, 'manifest.json'), JSON.stringify(manifestJson, null, 2) + '\n', 'utf8');
 
-  console.error(`[DONE] v8 saved: profiles=${profilesJson.count} (enriched=${enriched}), alltime=${allTimeRanked.length}, elapsed=${Math.round((Date.now() - t0) / 1000)}s`);
+  console.error(`[DONE] saved: profiles=${profilesJson.count} (enriched=${enriched}, skipped=${skipped} ${JSON.stringify(skipReasons)}), alltime=${allTimeRanked.length}, elapsed=${Math.round((Date.now() - t0) / 1000)}s`);
   console.error('[TOP10 ALLTIME]', allTimeRanked.slice(0, 10).map((x) => `#${x.rank} ${x.zh}(${x.active ? '现役' : '引退'}) ${x.badges.join(' ')}`).join(' | '));
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+if (IS_MAIN) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}
