@@ -146,10 +146,14 @@ async function mapPool(items, concurrency, worker) {
 
 async function writeJsonAtomic(filePath, obj) {
   const text = JSON.stringify(obj, null, 2) + '\n';
+  const buf = Buffer.from(text, 'utf8');
   const tmp = `${filePath}.tmp.${process.pid}`;
-  await writeFile(tmp, text, 'utf8');
+  await writeFile(tmp, buf);
   await rename(tmp, filePath);
-  return Buffer.byteLength(text, 'utf8');
+  return {
+    sizeBytes: buf.length,
+    sha256: createHash('sha256').update(buf).digest('hex'),
+  };
 }
 
 async function main() {
@@ -269,8 +273,7 @@ async function main() {
   const updatedAt = formatLocalDate();
   const afterCount = Object.keys(profiles).length;
   const payload = { version: 1, updatedAt, count: afterCount, profiles };
-  const sizeBytes = await writeJsonAtomic(existingFile, payload);
-  const sha256 = createHash('sha256').update(await readFile(existingFile)).digest('hex');
+  const { sizeBytes, sha256 } = await writeJsonAtomic(existingFile, payload);
 
   const manifestFile = path.join(ROOT_DIR, 'manifest.json');
   const manifest = JSON.parse(await readFile(manifestFile, 'utf8'));

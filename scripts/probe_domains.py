@@ -11,11 +11,13 @@
 #   python3 scripts/probe_domains.py --output /tmp/domains-probed.json
 #   python3 scripts/probe_domains.py --write
 import argparse, json, os, re, sys, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_PATH = os.path.join(ROOT, "domains.json")
 AGE_GATE_RE = re.compile(r"over18-modal|ageVerify|driver-verify|/over18\?respond=1", re.I)
+MAX_WORKERS = 8
 
 
 def build_opener(proxy=None):
@@ -36,9 +38,9 @@ def build_opener(proxy=None):
     return opener
 
 
-def probe(domain, proxy=None):
+def probe(domain, proxy=None, opener=None):
     url = f"https://{domain}/"
-    opener = build_opener(proxy)
+    opener = opener or build_opener(proxy)
     try:
         with opener.open(url, timeout=15) as resp:
             status = resp.status
@@ -77,10 +79,28 @@ def main(argv=None):
     with open(args.domains, "r", encoding="utf-8") as f:
         data = json.load(f)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for key, site in data.get("sites", {}).items():
+    opener = build_opener(args.proxy)
+    sites = list(data.get("sites", {}).items())
+    tasks = [
+        (site_idx, domain_idx, domain)
+        for site_idx, (_, site) in enumerate(sites)
+        for domain_idx, domain in enumerate(site.get("domains", []))
+    ]
+    probe_results = {}
+    if tasks:
+        worker_count = min(MAX_WORKERS, len(tasks))
+        with ThreadPoolExecutor(max_workers=worker_count) as pool:
+            futures = {
+                pool.submit(probe, domain, args.proxy, opener): (site_idx, domain_idx)
+                for site_idx, domain_idx, domain in tasks
+            }
+            for future, task_key in futures.items():
+                probe_results[task_key] = future.result()
+
+    for site_idx, (key, site) in enumerate(sites):
         results = []
-        for domain in site.get("domains", []):
-            result = probe(domain, proxy=args.proxy)
+        for domain_idx, domain in enumerate(site.get("domains", [])):
+            result = probe_results[(site_idx, domain_idx)]
             result["checkedAt"] = now
             results.append(result)
             flags = []

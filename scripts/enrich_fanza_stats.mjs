@@ -63,6 +63,8 @@ function normalizeKey(raw) {
     .toLowerCase();
 }
 
+const RETIRED_KEYS = new Set(['三上悠亜', '明日花キララ', '相沢みなみ', '高橋しょう子', '架乃ゆら', '新ありな', '楓カレン'].map(normalizeKey));
+
 function stripParens(raw) {
   return String(raw ?? '').replace(/（[^）]*）|\([^)]*\)/g, '').trim();
 }
@@ -175,26 +177,40 @@ async function main() {
   }
 
   let proclivityOk = 0;
-  for (const url of PROCLIVITY_MONTHS) {
-    try {
-      const res = await fetchWithRetry(url, { timeoutMs: 20000 }, 3);
-      const html = await res.text();
-      const rowRe = /<tr[^>]*>\s*<td[^>]*column-1[^>]*>\s*(\d+)\s*<\/td>\s*<td[^>]*column-2[^>]*>.*?actress(?:%3D|=)(\d+).*?>([^<]+)<\/a>/gis;
-      let count = 0;
-      for (const m of html.matchAll(rowRe)) {
-        const rank = Number(m[1]);
-        const fid = m[2];
-        const name = m[3].trim();
-        if (rank >= 1 && rank <= 100 && name) {
-          recordChart(name, rank, fid);
-          count++;
+  const proclivityResults = new Array(PROCLIVITY_MONTHS.length);
+  let pIdx = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(CONCURRENCY, PROCLIVITY_MONTHS.length) }, async () => {
+      while (pIdx < PROCLIVITY_MONTHS.length) {
+        const i = pIdx++;
+        const url = PROCLIVITY_MONTHS[i];
+        try {
+          const res = await fetchWithRetry(url, { timeoutMs: 20000 }, 3);
+          proclivityResults[i] = { url, html: await res.text(), err: null };
+        } catch (e) {
+          proclivityResults[i] = { url, html: null, err: e };
         }
       }
-      if (count > 0) proclivityOk++;
-      console.error(`[proclivity] ${url.slice(-7)}: ${count} rows`);
-    } catch (e) {
-      console.error(`[proclivity] WARN ${url.slice(-7)}: ${e.message}`);
+    }),
+  );
+  for (const { url, html, err } of proclivityResults) {
+    if (err || !html) {
+      console.error(`[proclivity] WARN ${url.slice(-7)}: ${err?.message || 'empty'}`);
+      continue;
     }
+    const rowRe = /<tr[^>]*>\s*<td[^>]*column-1[^>]*>\s*(\d+)\s*<\/td>\s*<td[^>]*column-2[^>]*>.*?actress(?:%3D|=)(\d+).*?>([^<]+)<\/a>/gis;
+    let count = 0;
+    for (const m of html.matchAll(rowRe)) {
+      const rank = Number(m[1]);
+      const fid = m[2];
+      const name = m[3].trim();
+      if (rank >= 1 && rank <= 100 && name) {
+        recordChart(name, rank, fid);
+        count++;
+      }
+    }
+    if (count > 0) proclivityOk++;
+    console.error(`[proclivity] ${url.slice(-7)}: ${count} rows`);
   }
 
   // Also include current hot board (2026-12)
@@ -349,7 +365,6 @@ async function main() {
         p.ratingScore = Math.round(ratingNum * 100) / 100;
       }
       // Active heuristic: charted in last 12 months OR on hot/rookie board OR has solo works in top recent page & not explicitly retired
-      const RETIRED_KEYS = new Set(['三上悠亜', '明日花キララ', '相沢みなみ', '高橋しょう子', '架乃ゆら', '新ありな', '楓カレン'].map(normalizeKey));
       p.active = !RETIRED_KEYS.has(key) && (Boolean(cs) || hasRecentSolo);
       enriched++;
     }

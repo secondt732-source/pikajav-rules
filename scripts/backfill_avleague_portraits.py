@@ -33,6 +33,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -134,18 +135,20 @@ def strip_html(fragment):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", fragment or "")).strip()
 
 
+@lru_cache(maxsize=16384)
 def norm_name(raw):
     s = unicodedata.normalize("NFKC", str(raw or "")).lower()
     s = re.sub(r"[\s・･·\-_/（）()「」『』【】\[\]～~!！?？,，.。、:：'\"`]", "", s)
     return s
 
 
-def name_variants(raw):
+@lru_cache(maxsize=16384)
+def _name_variants_cached(raw):
     """Full normalized name plus base/alias parts of 'new（old）' names."""
     out = []
     raw = str(raw or "").strip()
     if not raw:
-        return out
+        return ()
     parts = [raw]
     m = re.match(r"^(.+?)[（(](.+?)[）)]$", raw)
     if m:
@@ -154,7 +157,11 @@ def name_variants(raw):
         n = norm_name(p)
         if n and n not in out:
             out.append(n)
-    return out
+    return tuple(out)
+
+
+def name_variants(raw):
+    return list(_name_variants_cached(raw))
 
 
 def parse_directory_page(text):
@@ -445,8 +452,40 @@ def main():
                     row["name"] = detail["name"]
                 row["detailLoaded"] = True
 
-    # Check matched pages for act_quality and validate the image itself.
+    # Validate candidate act_quality image URLs concurrently in candidate-priority waves
+    # so only needed fallback URLs are fetched while overlapping network RTTs.
     validation_cache = {}
+    unresolved = set(matched_keys)
+    max_candidates = max((len(per_target_matches[k]) for k in matched_keys), default=0)
+    for cand_idx in range(max_candidates):
+        if not unresolved:
+            break
+        wave_urls = []
+        seen_wave = set()
+        for key in matched_keys:
+            if key not in unresolved:
+                continue
+            ids = per_target_matches[key]
+            if cand_idx >= len(ids):
+                continue
+            og_url = (roster_by_id.get(ids[cand_idx]) or {}).get("ogImage")
+            if is_act_quality_url(og_url) and og_url not in validation_cache and og_url not in seen_wave:
+                seen_wave.add(og_url)
+                wave_urls.append(og_url)
+        if wave_urls:
+            validation_cache.update(run_parallel(wave_urls, validate_image_url))
+        still_unresolved = set()
+        for key in unresolved:
+            ids = per_target_matches[key]
+            if cand_idx >= len(ids):
+                continue
+            og_url = (roster_by_id.get(ids[cand_idx]) or {}).get("ogImage")
+            if is_act_quality_url(og_url) and validation_cache.get(og_url, (False,))[0]:
+                continue
+            still_unresolved.add(key)
+        unresolved = still_unresolved
+
+    # Check matched pages for act_quality and collect validation outcomes.
     for key in matched_keys:
         profile = profiles[key]
         reasons = []

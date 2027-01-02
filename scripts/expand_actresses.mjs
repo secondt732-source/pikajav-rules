@@ -136,6 +136,36 @@ async function main(){
 
   let added=0,merged=0,skippedExisting=0,fetchFail=0;
   const newEntries=[];
+  // Pre-fetch EN & ZH-Hant detail pages concurrently for candidates likely to be added.
+  const prefetchRows=[];
+  const seenPrefetchIds=new Set();
+  const remainingSlots=Math.max(0, DICT_TARGET - dict.entries.length);
+  let plannedNew=0;
+  for(const cand of candidates){
+    if(cand.src==='directory' && plannedNew>=remainingSlots) break;
+    if(byVariant.get(norm(cand.native))||(cand.aliasNative?byVariant.get(norm(cand.aliasNative)):null)) continue;
+    if(/[・･]$/.test(cand.native)||cand.native.length<2) continue;
+    plannedNew++;
+    const row=directory.get(norm(cand.native))||(cand.aliasNative?directory.get(norm(cand.aliasNative)):null);
+    if(row && !seenPrefetchIds.has(row.id)){
+      seenPrefetchIds.add(row.id);
+      prefetchRows.push(row);
+    }
+  }
+  const detailHtmlCache=new Map();
+  if(prefetchRows.length){
+    log(`并发预取新词条详情页 ${prefetchRows.length} 人 (EN/ZH)...`);
+    await pool(prefetchRows,8,async(row)=>{
+      try{
+        const [enHtml,zhHtml]=await Promise.all([
+          fetchText(`${BASE}/en/actress/${row.id}.html`,4).catch(()=> ''),
+          fetchText(`${BASE}/zh-hant/actress/${row.id}.html`,4).catch(()=> ''),
+        ]);
+        detailHtmlCache.set(row.id,{enHtml,zhHtml});
+      }catch{}
+    });
+  }
+
   for(const cand of candidates){
     if(dict.entries.length+newEntries.length>=DICT_TARGET && cand.src==='directory')break;
     const existing=byVariant.get(norm(cand.native))||(cand.aliasNative?byVariant.get(norm(cand.aliasNative)):null);
@@ -156,7 +186,8 @@ async function main(){
     let romaji='',zhRaw=cand.native;
     if(row){
       try{
-        const [enHtml,zhHtml]=await Promise.all([
+        const cached=detailHtmlCache.get(row.id);
+        const [enHtml,zhHtml]=cached?[cached.enHtml,cached.zhHtml]:await Promise.all([
           fetchText(`${BASE}/en/actress/${row.id}.html`,4).catch(()=> ''),
           fetchText(`${BASE}/zh-hant/actress/${row.id}.html`,4).catch(()=> ''),
         ]);

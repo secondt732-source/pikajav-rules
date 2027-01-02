@@ -451,7 +451,7 @@ async function fetchAvLeagueTags() {
   log('标签 ID 映射:', JSON.stringify(tagIds));
 
   const tagMembers = new Map(); // tagId -> { id, name, ... }[]
-  for (const def of TAG_DEFS) {
+  const tagPages = await mapPool(TAG_DEFS, AVLEAGUE_CONCURRENCY, async (def) => {
     const ctagId = tagIds[def.id];
     const firstUrl = `${AVLEAGUE_BASE}/actress-list/ctag/${ctagId}_all_default_1.html`;
     const firstHtml = await fetchText(firstUrl, { timeoutMs: 25000, retries: 8 });
@@ -459,8 +459,11 @@ async function fetchAvLeagueTags() {
     for (const row of parseTagPageActresses(firstHtml, 0)) {
       if (!byId.has(row.id)) byId.set(row.id, row);
     }
-    tagMembers.set(def.id, [...byId.values()]);
-    log(`标签 ${def.label} (ctag ${ctagId}) 抓到人气前 ${byId.size} 位女优`);
+    return { def, ctagId, members: [...byId.values()] };
+  });
+  for (const { def, ctagId, members } of tagPages) {
+    tagMembers.set(def.id, members);
+    log(`标签 ${def.label} (ctag ${ctagId}) 抓到人气前 ${members.length} 位女优`);
   }
 
   // 汇总全部标签下出现过的女优，统一拉取资料页（作品数 / 罩杯 / 头像）
@@ -570,15 +573,19 @@ function validateRankingsObject(rankings) {
 
 async function writeJsonAtomic(file, data) {
   const json = `${JSON.stringify(data, null, 2)}\n`;
+  const buf = Buffer.from(json, 'utf8');
   const tmp = `${file}.tmp-${process.pid}-${Date.now()}`;
-  await writeFile(tmp, json, 'utf8');
+  await writeFile(tmp, buf);
   try {
     await rename(tmp, file);
   } catch (err) {
     await rm(tmp, { force: true }).catch(() => {});
     throw err;
   }
-  return Buffer.byteLength(json, 'utf8');
+  return {
+    sizeBytes: buf.length,
+    sha256: createHash('sha256').update(buf).digest('hex'),
+  };
 }
 
 async function main() {
@@ -593,12 +600,18 @@ async function main() {
   const hasHistory = Boolean(previous);
   const unmatchedMap = new Map();
 
-  // 1) FANZA 月间女优榜
-  log('抓取 FANZA 月间女优榜 TOP100...');
-  const hotRaw = await fetchFanzaActressRanking({
-    limit: HOT_LIMIT,
-    filter: { monthly: { floor: 'AV' } },
-  });
+  // 1) & 2) 并发抓取 FANZA 月间女优榜 TOP100 与半期女优榜 TOP50
+  log('并发抓取 FANZA 月间女优榜 TOP100 与半期女优榜 TOP50...');
+  const [hotRaw, rookieRaw] = await Promise.all([
+    fetchFanzaActressRanking({
+      limit: HOT_LIMIT,
+      filter: { monthly: { floor: 'AV' } },
+    }),
+    fetchFanzaActressRanking({
+      limit: 100,
+      filter: { halfMonthly: {} },
+    }),
+  ]);
   const prevHot = previous?.boards.get('hot')?.items ?? null;
   const hotItems = hotRaw.items
     .filter((entry) => entry?.actress?.name)
@@ -627,12 +640,6 @@ async function main() {
     });
   log(`hot 抓取 ${hotItems.length} 条，来源 updatedAt=${hotRaw.updatedAt ?? 'unknown'}`);
 
-  // 2) FANZA 半期女优榜（新人/半期口径）
-  log('抓取 FANZA 半期女优榜 TOP50...');
-  const rookieRaw = await fetchFanzaActressRanking({
-    limit: 100,
-    filter: { halfMonthly: {} },
-  });
   const prevRookie = previous?.boards.get('rookie')?.items ?? null;
   const rookieItems = rookieRaw.items
     .filter((entry) => entry?.actress?.name)
@@ -764,9 +771,7 @@ async function main() {
   validateRankingsObject(rankings);
 
   const rankingsFile = path.join(ROOT_DIR, 'rankings.json');
-  const size = await writeJsonAtomic(rankingsFile, rankings);
-  const finalJson = await readFile(rankingsFile);
-  const sha256 = createHash('sha256').update(finalJson).digest('hex');
+  const { sizeBytes: size, sha256 } = await writeJsonAtomic(rankingsFile, rankings);
 
   const profilesFile = path.join(ROOT_DIR, 'actress_profiles.json');
   const profilesPayload = {
@@ -775,9 +780,7 @@ async function main() {
     count: Object.keys(profilesMap).length,
     profiles: profilesMap,
   };
-  const profilesSize = await writeJsonAtomic(profilesFile, profilesPayload);
-  const profilesJson = await readFile(profilesFile);
-  const profilesSha256 = createHash('sha256').update(profilesJson).digest('hex');
+  const { sizeBytes: profilesSize, sha256: profilesSha256 } = await writeJsonAtomic(profilesFile, profilesPayload);
 
   const manifestFile = path.join(ROOT_DIR, 'manifest.json');
   const manifest = JSON.parse(await readFile(manifestFile, 'utf8'));
